@@ -4,17 +4,32 @@ By [LoreweaverJen](https://play.aidungeon.com/search?contentType=scenario&sort=n
 
 Add campaign chapters and optional missions to your existing adventure. New adventures started from the updated scenario already include these cards.
 
-## Choose your downloads
+## 📥 Mission Downloads
 
-| Campaign | Download | Cards |
-|---|---|---:|
-| Jason | [Chapter 1 — Just Like Paradise](Jason-Chapter-1.json) | 22 |
-| Jason | [Chapter 2 — Paradise Lost](Jason-Chapter-2.json) | 12 |
-| Jason | [Jason-exclusive optional missions](Jason-Optional-Missions.json) | 8 |
-| Lucia | [Chapter 1 — Just Like Paradise](Lucia-Chapter-1.json) | 15 |
-| Lucia | [Chapter 2 — Paradise Lost](Lucia-Chapter-2.json) | 18 |
-| Lucia | [Lucia-exclusive optional missions](Lucia-Optional-Missions.json) | 2 |
-| All characters | [Shared optional missions](Shared-Optional-Missions.json) | 12 |
+### Jason Duval
+
+| Deck | Missions | Download |
+|---|---:|---|
+| Chapter 1 — Just Like Paradise | 22 | [JSON](./Jason/Jason-Chapter-1.json) |
+| Chapter 2 — Paradise Lost | 12 | [JSON](./Jason/Jason-Chapter-2.json) |
+| Jason Optional Missions | 8 | [JSON](./Jason/Jason-Optional-Missions.json) |
+
+### Lucia Caminos
+
+| Deck | Missions | Download |
+|---|---:|---|
+| Chapter 1 — Just Like Paradise | 15 | [JSON](./Lucia/Lucia-Chapter-1.json) |
+| Chapter 2 — Paradise Lost | 18 | [JSON](./Lucia/Lucia-Chapter-2.json) |
+| Lucia Optional Missions | 2 | [JSON](./Lucia/Lucia-Optional-Missions.json) |
+
+### All Characters (Including Custom Character)
+
+| Deck | Missions | Download |
+|---|---:|---|
+| Shared Optional Missions | 12 | [JSON](./Shared/Shared-Optional-Missions.json) |
+
+Click the JSON link for your desired deck, then select
+**Download raw file** to save it to your computer.
 
 ### Returning players
 
