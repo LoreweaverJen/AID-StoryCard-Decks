@@ -1,0 +1,200 @@
+[
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "What's in the Bag? (L016),L016",
+    "value": "{Mission: What's in the Bag? (L016)\nLucia Campaign only.\nPrerequisite: Discharge Time (L015).\nLucia and seriously injured Jason establish temporary accommodation in Room 06 at the Starlet Motel, Port Gellhorn. Weazel News broadcasts Captain Méndez blaming them for the Visitor Center violence. Lucia has concealed the stolen brown leather duffel bag in the bathroom.\nObjectives: Examine the bag with Jason. Discover a bronze-green statue of a draped woman accompanied by the message \"From my collection. She reminded me of someone.\" Discover a black portable Bastion hard drive. Its contents remain inaccessible without suitable computer equipment. Secure both items and discuss immediate necessities.\nReward: None.\nMISSION PASSED — WHAT'S IN THE BAG? (L016)\nNEXT MISSIONS UNLOCKED — AMBULANCE CHASER (L017), OVERNIGHT CHARGES (L018), JUST MOVED IN (L019)\nMISSION MANAGEMENT: Follow Notes; resume sandbox gameplay.}",
+    "type": "Mission",
+    "title": "Lucia: What's in the Bag? (L016)",
+    "description": "Upon starting, set Active to What's in the Bag? (L016), remove it from Available and pin this card.\n\nUpon completion:\n- Set Active to None.\n- Add What's in the Bag? (L016) to Completed.\n- Add Ambulance Chaser (L017), Overnight Charges (L018) and Just Moved In (L019) to Available and Unlocked Missions.\n- Update Timeline: Chapter 2 — Paradise Lost. Jason and Lucia temporarily reside in Room 06 at the Starlet Motel, Port Gellhorn. Jason remains seriously injured.\n- Add the Bronze Woman Statue and Bastion Hard Drive to Personal Possessions, recording their actual storage location.\n- Unpin this card.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Ambulance Chaser (L017),L017",
+    "value": "{Mission: Ambulance Chaser (L017)\nLucia Campaign only.\nPrerequisite: What's in the Bag? (L016).\nThe ambulance used during the hospital escape was concealed in an abandoned barn east of the Starlet Motel. Local addicts have stolen it, risking discovery by authorities. A red quadbike remains at the barn.\nObjectives: Investigate the barn, locate the missing ambulance and pursue it near Howe Dairy, Tucker's Citrus Farms and Emerald Springs. Permanently dispose of or disable the ambulance to prevent it being traced back to the couple. Escape pursuit. Methods remain player-directed.\nRecognize prior disposal. If authorities recover the ambulance first, the mission may fail.\nReward: None.\nMISSION PASSED — AMBULANCE CHASER (L017), if successful.\nMISSION FAILED — AMBULANCE CHASER (L017), if unsuccessful.\nAnnounce only the applicable outcome.\nMISSION MANAGEMENT: Follow Notes; resume sandbox gameplay.\nFailure does not prevent chapter progression.}",
+    "type": "Mission",
+    "title": "Lucia: Ambulance Chaser (L017)",
+    "description": "Upon starting, set Active to Ambulance Chaser (L017), remove it from Available and pin this card.\n\nUpon resolution:\n- Set Active to None.\n- Add Ambulance Chaser (L017) to Completed or Failed, according to the outcome.\n- Record the ambulance's actual fate under Mission Consequences.\n- Update possessions, vehicles and finances only if affected.\n- Unpin this card.\n\nThis mission may be missed or failed without preventing Chapter 2 progression.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Overnight Charges (L018),L018",
+    "value": "{Mission: Overnight Charges (L018)\nLucia Campaign only.\nPrerequisite: What's in the Bag? (L016).\nLinda, manager of the Starlet Motel, demands $900 for the couple's accommodation. Lucia must address the outstanding charges while Jason recovers.\nObjectives: Speak with Linda at reception. Pay the charges if sufficient funds are available, negotiate deferred payment or voluntarily offer suitable collateral. Tommy's engraved gold necklace may serve as collateral only if actually owned and offered with its owner's consent. Linda retains any accepted collateral until the debt is settled. Deferred charges may increase the established debt to $1,080.\nReward: Continued accommodation.\nMISSION PASSED — OVERNIGHT CHARGES (L018)\nNEXT MISSION UNLOCKED — BEHIND ON PAYMENTS (L027), if debt remains.\nNEXT MISSION UNLOCKED — GIRLS' TRIP (L021), once L020 is completed.\nMISSION MANAGEMENT: Follow Notes; resume sandbox gameplay.}",
+    "type": "Mission",
+    "title": "Lucia: Overnight Charges (L018)",
+    "description": "Upon starting, set Active to Overnight Charges (L018), remove it from Available and pin this card.\n\nUpon completion:\n- Set Active to None.\n- Add Overnight Charges (L018) to Completed.\n- Record actual payments under Finances.\n- Record any outstanding motel debt under Finances.\n- Record surrendered collateral, its established owner and current holder under Personal Possessions. The item remains unavailable for use while held by Linda.\n- Add Behind on Payments (L027) to Available and Unlocked Missions if debt remains. If fully paid, record L027 as Completed.\n- If Got Pills? (L020) is completed, add Girls' Trip (L021) to Available and Unlocked Missions.\n- Unpin this card.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Just Moved In (L019),L019",
+    "value": "{Mission: Just Moved In (L019)\nLucia Campaign only.\nPrerequisite: What's in the Bag? (L016).\nJason and Lucia need basic supplies after losing their Key Lento residence. The Alpha Convenience Store at the gas station across from the Starlet Motel stocks groceries, medical supplies and personal care products.\nObjectives: Obtain soda, protein bars, fruit, soup, gauze, bandanas, hair clippers and a makeup bag. Recognize suitable supplies already possessed. Purchases typically total approximately $55. Return to Room 06, put away the supplies and provide Jason with his necessities. Jason remains injured and requires further care.\nReward: Purchased supplies.\nMISSION PASSED — JUST MOVED IN (L019)\nNEXT MISSION UNLOCKED — GOT PILLS? (L020)\nMISSION MANAGEMENT: Follow Notes; resume sandbox gameplay.}",
+    "type": "Mission",
+    "title": "Lucia: Just Moved In (L019)",
+    "description": "Upon starting, set Active to Just Moved In (L019), remove it from Available and pin this card.\n\nUpon completion:\n- Set Active to None.\n- Add Just Moved In (L019) to Completed.\n- Add Got Pills? (L020) to Available and Unlocked Missions.\n- Deduct actual purchase expenses if not already recorded.\n- Update Personal Possessions with acquired supplies.\n- Unpin this card.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Got Pills? (L020),L020",
+    "value": "{Mission: Got Pills? (L020)\nLucia Campaign only.\nPrerequisite: Just Moved In (L019).\nJason's persistent pain requires stronger medication. Lucia seeks information from residents of the Starlet Motel. Locate Danny, the motel's night manager, and ask about strong painkillers. He directs Lucia to Vicki in Room 10. Vicki's door is decorated with stickers and chalk drawings. Three stray cats frequent the motel grounds.\nObjectives: Ask motel residents about obtaining painkillers. Locate Vicki's room and establish contact with her. Interactions with the stray cats and other residents are optional. Conclude upon contacting Vicki; obtaining medication is handled in subsequent missions.\nReward: None.\nMISSION PASSED — GOT PILLS? (L020)\nNEXT MISSION UNLOCKED — GIRLS' TRIP (L021), once L018 is completed.\nMISSION MANAGEMENT: Follow Notes; resume sandbox gameplay.}",
+    "type": "Mission",
+    "title": "Lucia: Got Pills? (L020)",
+    "description": "Upon starting, set Active to Got Pills? (L020), remove it from Available and pin this card.\n\nUpon completion:\n- Set Active to None.\n- Add Got Pills? (L020) to Completed.\n- If Overnight Charges (L018) is completed, add Girls' Trip (L021) to Available and Unlocked Missions.\n- Unpin this card.\n\nGirls' Trip (L021) may begin immediately following this mission if its prerequisites are satisfied. Pin the next mission card when ready to proceed.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Girls' Trip (L021),L021",
+    "value": "{Mission: Girls' Trip (L021)\nLucia Campaign only.\nPrerequisites: Overnight Charges (L018), Got Pills? (L020).\nVicki offers Zombix, but Jason needs stronger painkillers. She agrees to help.\nObjectives:\n- Accompany Vicki in her '65 Dominator to Delights Cabaret, where she collects her paycheck from Frankie Delight.\n- Visit Dunk's Trailer. Finding him absent, follow leads from the boatyard to a car wash.\n- Encounter Dunk and hostile members of Kolts & Associates. Allow player-directed resolution.\n- Pursue Dunk when he flees, ending near Rodgers Ranch & Shooting Range.\n- Return to Dunk's Trailer. Dunk promises to obtain painkillers through Doctor Bill.\n\nReward: $50 from Vicki via BuckMe.\nMISSION PASSED — GIRLS' TRIP (L021)\nNEXT MISSIONS UNLOCKED — PLAY NURSE (L022), MOSES (L023), NEW LOOK (L024), HOW DO I LOOK? (L025)\nSLAM DUNK (L028) becomes available upon subsequent contact from Dunk.\nMISSION MANAGEMENT: Follow Notes; resume sandbox gameplay.}",
+    "type": "Mission",
+    "title": "Lucia: Girls' Trip (L021)",
+    "description": "Upon accepting:\n- Active: Girls' Trip (L021)\n- Remove L021 from Available.\n- Pin this Story Card.\n\nUpon completion:\n- Active: None.\n- Completed: Add Girls' Trip (L021).\n- Available and Unlocked Missions: Add Play Nurse (L022), Moses (L023), New Look (L024) and How Do I Look? (L025).\n- Finances: Add $50 to BuckMe Checking when received.\n- Mission Consequences: Record established relationships with Vicki and Dunk, Dunk's promise to obtain painkillers and any lasting consequences involving Kolts & Associates.\n- Unpin this Story Card.\n\nThe four newly available missions may be completed in any order. Slam Dunk (L028) becomes available following Dunk's subsequent contact.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Play Nurse (L022),L022",
+    "value": "{Mission: Play Nurse (L022)\nLucia Campaign only.\nPrerequisite: Girls' Trip (L021).\nJason remains seriously injured in Room 06 at the Starlet Motel. His recovery requires rest, food, medical supplies and effective pain relief.\nObjectives:\n- Return to the motel and check on Jason.\n- Discuss his condition and immediate needs.\n- Provide available supplies and assistance.\n- Contact Dunk regarding the promised painkillers if still outstanding.\nAllow natural conversations, calls from Lorena regarding Tomas, and optional exercise near the motel pool.\nEstablish an ongoing responsibility to check on Jason between other activities. His condition improves gradually.\nReward: None.\nMISSION PASSED — PLAY NURSE (L022)\nOngoing care concludes following Breakfast Run (L029).\nMISSION MANAGEMENT: Follow Notes; resume sandbox gameplay.}",
+    "type": "Mission",
+    "title": "Lucia: Play Nurse (L022)",
+    "description": "Upon accepting:\n- Active: Play Nurse (L022)\n- Remove L022 from Available.\n- Pin this Story Card.\n\nUpon completion:\n- Active: None.\n- Completed: Add Play Nurse (L022).\n- Append the following to Campaign Timeline:\n\nJason is recovering from serious injuries at the Starlet Motel. Lucia periodically checks on him and assists with his ongoing care. His mobility and independence gradually improve.\n\n- Update Personal Possessions and Finances as applicable.\n- Unpin this Story Card.\n\nContinue other missions and unrestricted sandbox gameplay. Remove the ongoing caregiving responsibility following Breakfast Run (L029).",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Moses (L023),L023",
+    "value": "{Mission: Moses (L023)\nLucia Campaign only.\nPrerequisite: Girls' Trip (L021).\nVicki recommends Moses Watkins, owner of Watkins Auto Parts in Port Gellhorn, for acquiring reliable personal transportation.\nObjectives:\n- Meet Moses at Watkins Auto Parts.\n- Learn to identify vehicles with no tracker, standard trackers or advanced trackers using WAiNK.\n- Learn about the Slim Jim and vehicle access.\n- Acquire a suitable untracked vehicle, recognizing eligible vehicles already possessed.\n- Return to Moses for complimentary respraying and registration.\nAdvanced tracker removal remains unavailable until later progression.\nReward: First vehicle respray and registration free. Unlock Vehicle Sales and Vehicle Registration.\nMISSION PASSED — MOSES (L023)\nNEXT MISSION UNLOCKED — DAILY DRIVER (L026)\nMISSION MANAGEMENT: Follow Notes; resume sandbox gameplay.}",
+    "type": "Mission",
+    "title": "Lucia: Moses (L023)",
+    "description": "Upon accepting:\n- Active: Moses (L023)\n- Remove L023 from Available.\n- Pin this Story Card.\n\nUpon completion:\n- Active: None.\n- Completed: Add Moses (L023).\n- Available and Unlocked Missions: Add Daily Driver (L026).\n- Personal Vehicle: Record the actual registered vehicle, including model, appearance and condition.\n- Personal Possessions: Record equipment actually acquired.\n- Unlocked Activities: Add Vehicle Sales and Vehicle Registration.\n- Mission Consequences: Record Moses as an established contact and the complimentary registration as redeemed.\n- Update Finances as applicable.\n- Unpin this Story Card.\n\nSubsequent vehicle registration and respraying are subject to applicable charges.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "New Look (L024),L024",
+    "value": "{Mission: New Look (L024)\nLucia Campaign only.\nPrerequisite: Girls' Trip (L021).\nFollowing the news coverage of the Visitor Center incident, Lucia has an opportunity to alter her appearance.\nObjectives:\n- Visit Pearl House Hair Salon in Port Gellhorn.\n- Consult the stylist and select a new hairstyle or hair color. Makeup changes are optional.\n- Purchase and apply the selected appearance change. Alternatively, achieve a meaningful hairstyle change using available personal grooming supplies.\nHairstyle prices vary; a Straight Bob costs $75. Deduct actual expenses for purchased services and supplies.\nAppearance choices remain player-directed. Changing appearance does not automatically erase police attention or criminal history.\nReward: Updated appearance. No cash reward.\nMISSION PASSED — NEW LOOK (L024)\nMISSION MANAGEMENT: Follow Notes; resume sandbox gameplay.\nNonrepeatable. Ordinary salon services remain available.}",
+    "type": "Mission",
+    "title": "Lucia: New Look (L024)",
+    "description": "Upon accepting:\n- Active: New Look (L024)\n- Remove L024 from Available.\n- Pin this Story Card.\n\nUpon completion:\n- Active: None.\n- Completed: Add New Look (L024).\n- Update Character appearance to reflect actual changes.\n- Deduct actual expenses if not already recorded.\n- Unpin this Story Card.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "How Do I Look? (L025),L025",
+    "value": "{Mission: How Do I Look? (L025)\nLucia Campaign only.\nPrerequisite: Girls' Trip (L021).\nFollowing recent news coverage, Lucia needs a fresh outfit. Bargain World in southern Port Gellhorn offers inexpensive secondhand clothing.\nObjectives:\n- Visit Bargain World or another suitable clothing retailer.\n- Select and acquire a new top and a pair of pants or shorts. Suitable clothing already acquired may satisfy the objective.\n- Change into the selected outfit.\nClothing prices vary by garment and retailer. Bargain World offers inexpensive thrift clothing, including $11 track shorts and $14 jeans. Deduct actual purchase expenses.\nClothing choices remain player-directed. Changing clothing does not automatically erase police attention or criminal history.\nReward: Acquired clothing. No cash reward.\nMISSION PASSED — HOW DO I LOOK? (L025)\nMISSION MANAGEMENT: Follow Notes; resume sandbox gameplay.\nNonrepeatable. Ordinary clothing purchases remain available.}",
+    "type": "Mission",
+    "title": "Lucia: How Do I Look? (L025)",
+    "description": "Upon accepting:\n- Active: How Do I Look? (L025)\n- Remove L025 from Available.\n- Pin this Story Card.\n\nUpon completion:\n- Active: None.\n- Completed: Add How Do I Look? (L025).\n- Update Personal Possessions with acquired clothing.\n- Update current appearance as applicable.\n- Deduct actual expenses if not already recorded.\n- Unpin this Story Card.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Daily Driver (L026),L026",
+    "value": "{Mission: Daily Driver (L026)\nLucia Campaign only.\nPrerequisite: Moses (L023).\nMoses sends a WhatUp photo of a white, open-top '82 Canis Crawler belonging to clients who failed to pay him.\nObjectives:\n- Locate the Crawler in the fenced yard of the former Trader's Union building on Gellhorn Avenue.\n- Recover the vehicle despite armed resistance, using player-directed methods.\n- Deliver it to Watkins Auto Parts, preserving its condition where possible.\nReward: $1,105–$1,375 depending on condition, with a potential $500 undamaged delivery bonus. Moses grants ownership of Port Gellhorn Station Garage via a confirmation message. Vice City Real Estate installs automatically. Unlock Steal Vehicles for Moses. The Crawler belongs to Moses.\nMISSION PASSED — DAILY DRIVER (L026)\nACTIVITY UNLOCKED — STEAL VEHICLES FOR MOSES\nMISSION MANAGEMENT: Follow Notes; resume sandbox gameplay.\nNonrepeatable. Six subsequent vehicle recovery assignments become available through Moses.}",
+    "type": "Mission",
+    "title": "Lucia: Daily Driver (L026)",
+    "description": "Upon accepting:\n- Active: Daily Driver (L026)\n- Remove L026 from Available.\n- Pin this Story Card.\n\nUpon completion:\n- Active: None.\n- Completed: Add Daily Driver (L026).\n- Finances: Record actual compensation and any applicable bonus once received.\n- Personal Properties: Add Port Gellhorn Station Garage — vehicle storage.\n- Unlocked Activities: Add Steal Vehicles for Moses.\n- Mission Consequences: Record access to the Vice City Real Estate app.\n- Preserve existing personal vehicle ownership.\n- Unpin this Story Card.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Behind on Payments (L027),L027",
+    "value": "{Mission: Behind on Payments (L027)\nLucia Campaign only.\nPrerequisite: Overnight Charges (L018).\nLinda expects settlement of the outstanding Starlet Motel charges. The original debt is $900, potentially increased to $1,080 through deferred payment. Respect the actual established balance and previous payments.\nObjectives:\n- Obtain sufficient funds through any legitimate or criminal activity.\n- Withdraw funds from BuckMe if needed.\n- Visit Linda at reception and settle the outstanding debt.\n- Recover Tommy's Necklace or other collateral only if previously surrendered.\nIf the debt was already fully settled, recognize completion without requiring another payment.\nReward: Motel debt cleared and applicable collateral returned. No cash reward.\nMISSION PASSED — BEHIND ON PAYMENTS (L027)\nMISSION MANAGEMENT: Follow Notes; resume sandbox gameplay.\nNonrepeatable.}",
+    "type": "Mission",
+    "title": "Lucia: Behind on Payments (L027)",
+    "description": "Upon accepting:\n- Active: Behind on Payments (L027)\n- Remove L027 from Available.\n- Pin this Story Card.\n\nUpon completion:\n- Active: None.\n- Completed: Add Behind on Payments (L027).\n- Finances: Deduct the actual outstanding payment if not already recorded.\n- Remove the settled Starlet Motel debt.\n- Personal Possessions: Restore possession of any returned collateral, preserving established ownership.\n- Mission Consequences: Record settlement of the motel debt.\n- Unpin this Story Card.\n\nIf the debt was fully settled during Overnight Charges (L018), this mission is already satisfied. Do not pay Linda twice.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Slam Dunk (L028),L028",
+    "value": "{Mission: Slam Dunk (L028)\nLucia Campaign only.\nPrerequisite: Girls' Trip (L021); subsequent contact from Dunk.\nObjectives:\n- Meet Dunk at his trailer regarding Jason's painkillers.\n- Locate retired Doctor Bill at Sarena's Bargain Store and secure his cooperation or custody.\n- Accompany Dunk to the Kolts & Associates compound near Bocamar Bridge. The encounter turns hostile.\n- Escape with Dunk and Bill, recovering Bill if separated.\n- Reach Wild Hog Point, where a confrontation with the Kolts results in Bill's death.\n- Secure the painkillers, return to Dunk's Trailer and deliver medication to Jason at the Starlet Motel.\nMethods remain player-directed. Jason improves gradually.\nReward: $1,700 via BuckMe the following day. Unlock Dunk's Fencing Service.\nMISSION PASSED — SLAM DUNK (L028)\nNEXT MISSION UNLOCKED — BREAKFAST RUN (L029), after sufficient recovery time.\nACTIVITY UNLOCKED — DUNK'S FENCING SERVICE\nMISSION MANAGEMENT: Follow Notes; resume sandbox gameplay.}",
+    "type": "Mission",
+    "title": "Lucia: Slam Dunk (L028)",
+    "description": "Upon accepting:\n- Active: Slam Dunk (L028)\n- Remove L028 from Available.\n- Pin this Story Card.\n\nUpon completion:\n- Active: None.\n- Completed: Add Slam Dunk (L028).\n- Unlocked Missions: Add Breakfast Run (L029). Add to Available once Jason has sufficiently recovered.\n- Pending Payments: Add $1,700 from Dunk, payable via BuckMe the following day.\n- Transfer the payment to BuckMe Checking when received and remove the pending entry.\n- Unlocked Activities: Add Dunk's Fencing Service.\n- Mission Consequences: Record Doctor Bill's death, acquisition of painkillers and lasting consequences involving Kolts & Associates.\n- Update Personal Possessions with actual retained items.\n- Unpin this Story Card.\n\nJason's ongoing recovery continues until Breakfast Run (L029). Donnie's Fencing Service remains permanently closed.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Breakfast Run (L029),L029",
+    "value": "{Mission: Breakfast Run (L029)\nLucia Campaign only.\nPrerequisite: Slam Dunk (L028); sufficient recovery time.\nJason has recovered enough to resume independent activity. He contacts Lucia about getting breakfast together.\nObjectives:\n- Reunite with Jason at the Starlet Motel.\n- Visit Hanks Waffles. Their breakfast outing develops into a robbery spree.\n- Pursue robbery opportunities at Hanks Waffles, Uncle Jack's Liquor, a thrift store, a convenience store and Watson Bay Liquor Store.\n- Resolve resistance and police pursuit through player-directed methods.\n- Escape safely with Jason and conclude the outing.\nJason remains an autonomous NPC. Allow natural banter without forced affection or violence.\nReward: Actual retained robbery proceeds.\nJason's ongoing caregiving requirement concludes.\nMISSION PASSED — BREAKFAST RUN (L029)\nNEXT MISSION UNLOCKED — COFFEE BREAK (L030)\nMISSION MANAGEMENT: Follow Notes; resume sandbox gameplay.}",
+    "type": "Mission",
+    "title": "Lucia: Breakfast Run (L029)",
+    "description": "Upon accepting:\n- Active: Breakfast Run (L029)\n- Remove L029 from Available.\n- Pin this Story Card.\n\nUpon completion:\n- Active: None.\n- Completed: Add Breakfast Run (L029).\n- Available and Unlocked Missions: Add Coffee Break (L030).\n- Finances: Record actual retained robbery proceeds and expenses.\n- Personal Possessions: Record actual retained loot.\n- Mission Consequences: Record lasting consequences from the robberies and police pursuit.\n- Remove Jason's ongoing caregiving requirement from Campaign Timeline.\n\nUpdate Jason's condition in Campaign Timeline:\n\nJason has recovered sufficiently to resume independent activities and criminal assignments. Jason and Lucia continue residing at the Starlet Motel in Port Gellhorn.\n\n- If Play Nurse (L022) remains incomplete, recognize Jason's recovery as satisfying its caregiving requirement. Add L022 to Completed and remove it from Available.\n- Remove any remaining caregiving objectives.\n- Do not restart Jason's recovery or ongoing caregiving after Breakfast Run.\n\n- Unpin this Story Card.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Coffee Break (L030),L030",
+    "value": "{Mission: Coffee Break (L030)\nLucia Campaign only.\nPrerequisite: Breakfast Run (L029).\nObjectives:\n- Encounter Wyman at the Starlet Motel, who mentions dirt bike racing at the Thrillbilly Mud Club.\n- Meet Jason in the motel kitchen. Coffee is available for $2.\n- Discuss leaving Port Gellhorn and relocating to Vice City, where Jason's friend Dre'Quan can arrange accommodation.\n- Establish a relocation requirement of $15,000 in available BuckMe Checking funds.\nReward: BuckMe Silver Checking ($100,000 limit), $100,000 Family Savings goal and 20% RydeMe discount. Award $2,000 interest only if the initial $5,000 savings milestone was achieved and interest remains unpaid.\nMISSION PASSED — COFFEE BREAK (L030)\nNEXT MISSIONS UNLOCKED — PREPARE FOR VICE CITY (L031), AFTERNOON DELIGHT (L032)\nMISSION MANAGEMENT: Follow Notes; resume sandbox gameplay.\nIntroduce local optional earning opportunities organically.}",
+    "type": "Mission",
+    "title": "Lucia: Coffee Break (L030)",
+    "description": "Upon accepting:\n- Active: Coffee Break (L030)\n- Remove L030 from Available.\n- Pin this Story Card.\n\nUpon completion:\n- Active: None.\n- Completed: Add Coffee Break (L030).\n- Available and Unlocked Missions: Add Prepare for Vice City (L031) and Afternoon Delight (L032).\n- Finances: Update BuckMe account tier to Silver Checking and Family Savings Goal to $100,000.\n- Record the $2,000 interest payment only if eligible and actually received.\n- Mission Consequences: Record the 20% RydeMe discount, relocation plans and Wyman's introduction to the Thrillbilly Mud Club.\n- Deduct actual expenses if not already recorded.\n- Unpin this Story Card.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Prepare for Vice City (L031),L031",
+    "value": "{Mission: Prepare for Vice City (L031)\nLucia Campaign only.\nPrerequisite: Coffee Break (L030).\nJason's friend Dre'Quan is arranging accommodation in Vice City. The couple needs $15,000 in available BuckMe Checking funds before relocating.\nObjectives:\n- Accumulate $15,000 through available legitimate or criminal activities.\n- Complete all remaining required Chapter 2 missions: L022–L028 and L032.\nPreviously accumulated checking funds count. Family Savings, pending payments, unsold loot and undeposited cash do not count.\nThis ongoing objective permits other missions and unrestricted sandbox gameplay.\nReward: None. The $15,000 is a financial threshold, not a fee.\nMISSION PASSED — PREPARE FOR VICE CITY (L031)\nNEXT MISSION UNLOCKED — CHECKING OUT (L033)\nMISSION MANAGEMENT: Follow Notes; resume sandbox gameplay.}",
+    "type": "Mission",
+    "title": "Lucia: Prepare for Vice City (L031)",
+    "description": "Upon accepting:\n- Active: None.\n- Remove L031 from Available.\n- Add the following Plot Essentials block:\n\n{Current Objectives:\nPrepare for Vice City (L031) — Accumulate $15,000 in available BuckMe Checking funds and complete remaining required Chapter 2 missions.}\n\nDo not keep this Story Card pinned while pursuing other missions.\n\nUpon satisfying both requirements:\n- Completed: Add Prepare for Vice City (L031).\n- Available and Unlocked Missions: Add Checking Out (L033).\n- Remove the completed objective from Current Objectives.\n- Preserve all accumulated funds.\n- Unpin this Story Card if pinned.\n\nAmbulance Chaser (L017) and optional missions are not required.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Afternoon Delight (L032),L032",
+    "value": "{Mission: Afternoon Delight (L032)\nLucia Campaign only.\nPrerequisite: Coffee Break (L030); invitation from Vicki.\nVicki proposes robbing her employer, Frankie Delight, during ladies' night at Delights Cabaret.\nObjectives:\n- Meet Vicki and coordinate the robbery with Jason.\n- Enter through the public entrance while Jason approaches backstage.\n- Use the distraction involving Mitico Mario, Lucky and the other dancers to access Frankie's office and open the safe (code 2008).\n- Secure the valuables. Security and hostile bikers intervene.\n- Regroup with Jason, escape through player-directed methods and deliver the agreed loot to Vicki.\nJason independently decides whether to participate in the performance. No forced attire, intimacy or violence.\nReward: $10,000 via BuckMe the following day, plus actual retained additional loot.\nMISSION PASSED — AFTERNOON DELIGHT (L032)\nMISSION MANAGEMENT: Follow Notes; reassess L031 and resume sandbox gameplay.}",
+    "type": "Mission",
+    "title": "Lucia: Afternoon Delight (L032)",
+    "description": "Upon accepting:\n- Active: Afternoon Delight (L032)\n- Remove L032 from Available.\n- Pin this Story Card.\n\nUpon completion:\n- Active: None.\n- Completed: Add Afternoon Delight (L032).\n- Pending Payments: Add $10,000 from Vicki, payable via BuckMe the following day.\n- Transfer the payment to BuckMe Checking when received and remove the pending entry.\n- Record additional cash or valuables only if actually retained.\n- Remove surrendered robbery loot from Personal Possessions.\n- Mission Consequences: Record lasting developments involving Vicki, Frankie Delight, club security and the hostile bikers.\n- Unpin this Story Card.\n\nReassess Prepare for Vice City (L031) after receiving payment. Checking Out (L033) becomes available only when all relocation requirements are satisfied.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Checking Out (L033),L033",
+    "value": "{Mission: Checking Out (L033)\nLucia Campaign only.\nPrerequisite: Prepare for Vice City (L031).\nPOINT OF NO RETURN: Require explicit acceptance before initiating irreversible events. Reconfirm the $15,000 BuckMe Checking requirement before departure.\nObjectives:\n- Receive Cal's warning about a murdered couple near Port Gellhorn. Jason warns that the motel has been compromised.\n- Armed attackers assault the Starlet Motel. Lucia encounters resistance near the cafeteria while Jason defends their room.\n- Survive the attack and regroup with Jason.\n- Escape the motel using available transportation. A Maibatsu Sanchez may provide temporary transport.\n- Reunite with Jason, evade pursuit and depart for Vice City, where Dre'Quan is arranging accommodation.\nPreserve established funds, properties and retained possessions. The motel is permanently vacated.\nReward: None.\nMISSION PASSED — CHECKING OUT (L033)\nCHAPTER 2 COMPLETE — PARADISE LOST\nMISSION MANAGEMENT: Follow Notes; resume sandbox gameplay.}",
+    "type": "Mission",
+    "title": "Lucia: Checking Out (L033)",
+    "description": "POINT OF NO RETURN\n\nStarting this mission permanently ends the Starlet Motel residency and initiates the transition to Chapter 3. Complete any desired motel-dependent activities and secure important possessions before accepting.\n\nConfirm that Prepare for Vice City (L031) is completed and at least $15,000 remains available in BuckMe Checking.\n\nUpon accepting:\n- Active: Checking Out (L033)\n- Remove L033 from Available.\n- Pin this Story Card.\n\nUpon completion:\n- Active: None.\n- Completed: Add Checking Out (L033).\n- Remove missions from Available only if their circumstances make completion impossible.\n- Preserve completed missions, unlocked questlines and unrelated mission progress.\n- Mission Consequences: Record the Starlet Motel attack, permanent departure and actual lasting consequences.\n- Preserve established bank balances, Family Savings, pending payments, owned properties and retained vehicles.\n- Update Personal Possessions to reflect actual retained or lost items.\n- Preserve the Bronze Woman Statue and Bastion Hard Drive if successfully secured.\n- Remove completed relocation and caregiving objectives.\n\nUpdate Campaign Timeline:\n\nChapter 2 — Paradise Lost is complete. Jason and Lucia have escaped the attack on the Starlet Motel and departed for Vice City, where Dre'Quan is arranging accommodation. Jason has recovered sufficiently for independent activity. Their former motel accommodation is no longer available. The Visitor Center conspiracy remains unresolved.\n\nUnpin this Story Card.\n\nCHAPTER 2 COMPLETE — PARADISE LOST.\nNext chapter: Welcome to Vice City.\n\nContinue unrestricted sandbox gameplay pending the availability of Chapter 3 missions.",
+    "useForCharacterCreation": false
+  }
+]

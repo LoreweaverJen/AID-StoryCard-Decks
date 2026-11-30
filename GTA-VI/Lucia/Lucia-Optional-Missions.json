@@ -1,0 +1,24 @@
+[
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Meditate with Jason (LO001),LO001",
+    "value": "{Mission: Meditate with Jason (LO001)\nLucia Campaign only.\nDuring a quiet morning at home, Lucia has an opportunity to invite Jason to meditate with her.\nObjectives:\n- Invite Jason to participate.\n- Choose a suitable meditation space, such as the balcony.\n- Share a meditation session.\n- Conclude the session naturally.\nJason remains autonomous, potentially responding with curiosity, humor or initial skepticism. Do not dictate Lucia's actions, emotions or romantic intentions.\nReward: Unlock Meditation activity if not already unlocked. No cash reward.\nMISSION PASSED — Meditate with Jason (LO001).\nNonrepeatable. Ordinary meditation remains available.}",
+    "type": "Mission",
+    "title": "Lucia: Meditate with Jason (LO001)",
+    "description": "Upon accepting:\n- Active: Meditate with Jason (LO001)\n- Remove LO001 from Available, if listed.\n- Pin this Story Card.\n\nUpon completion:\n- Active: None\n- Completed: Add Meditate with Jason (LO001)\n- Unlocked Activities: Add Meditation, if not already listed.\n- Unpin this Story Card.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Pick Up a Gun (LO002),LO002",
+    "value": "{Mission: Pick Up a Gun (LO002)\nLucia Campaign only.\nPrerequisite: Girls' Trip (L021).\nFollowing recent dangerous encounters, Lucia has an opportunity to obtain a personal firearm at Gellhorn Outfitters.\nObjectives:\n- Visit Gellhorn Outfitters in Port Gellhorn.\n- Purchase a suitable firearm or retrieve an existing owned firearm from the green weapon locker.\nThe Scorpio Nipper .38 costs $495. Retrieving an owned firearm is free. Recognize existing weapon ownership and previous acquisitions. No mandatory purchase, weapon discharge or combat.\nReward: Access to the acquired or retrieved firearm.\nMISSION PASSED — PICK UP A GUN (LO002)\nMISSION MANAGEMENT: Follow Notes; resume sandbox gameplay.\nOptional. Nonrepeatable.}",
+    "type": "Mission",
+    "title": "Lucia: Pick Up a Gun (LO002)",
+    "description": "AVAILABILITY\nAvailable after Girls' Trip (L021). Introduce naturally when Lucia discusses personal protection, acquiring weapons or visiting Gellhorn Outfitters.\n\nUpon accepting:\n- Active: Pick Up a Gun (LO002).\n- Remove LO002 from Available.\n- Pin this Story Card.\n\nUpon completion:\n- Active: None.\n- Completed: Add Pick Up a Gun (LO002).\n- Update Personal Possessions with the acquired or retrieved firearm.\n- Deduct actual purchase expenses if not already recorded.\n- Update weapon storage and carried equipment as appropriate.\n- Do not duplicate an existing owned firearm.\n- Unpin this Story Card.\n\nTRIVIA & NOTES:\nPick Up a Gun is an optional Chapter 2 errand contributing toward 100% completion in the original game. Lucia can purchase a firearm or retrieve an existing weapon from the green locker at Gellhorn Outfitters. The Scorpio Nipper .38 is priced at $495.\n\nThis mission is not required for main campaign progression.",
+    "useForCharacterCreation": false
+  }
+]

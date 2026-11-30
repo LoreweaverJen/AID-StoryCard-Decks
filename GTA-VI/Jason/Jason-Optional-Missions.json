@@ -1,0 +1,90 @@
+[
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Pick Up Groceries (JO001),JO001",
+    "value": "{Mission: Pick Up Groceries (JO001)\nJason Campaign only.\nWhile preparing for Lucia's release, Jason has an opportunity to stock the safehouse with groceries.\nObjectives:\n- Visit Key Lento Mini-Mart.\n- Select and purchase at least three grocery items. Examples: Apple ($1), Bread ($5), Coffee ($8).\n- Return to the safehouse and put away the groceries.\nDeduct actual purchase costs. Grocery choices and transportation are player-directed.\nReward: Stocked groceries at the safehouse. No cash reward.\nMISSION PASSED — Pick Up Groceries (JO001).\nNonrepeatable. Ordinary grocery shopping remains available.}",
+    "type": "Mission",
+    "title": "Jason: Pick Up Groceries (JO001)",
+    "description": "Upon accepting:\n- Active: Pick Up Groceries (JO001)\n- Remove JO001 from Available.\n- Pin this Story Card.\n\nUpon completion:\n- Active: None\n- Completed: Add Pick Up Groceries (JO001)\n- Update Finances and Personal Possessions as applicable.\n- Unpin this Story Card.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Buy Flowers (JO002),JO002",
+    "value": "{Mission: Buy Flowers (JO002)\nJason Campaign only.\nBefore Lucia's release, Jason has an opportunity to purchase flowers for her.\nObjectives:\n- Visit Key Lento Flower Stand.\n- Choose and purchase a bouquet: Small Bouquet ($5), Large Bouquet ($10), or Roses ($25).\n- Arrange delivery to the safehouse.\nDeduct the actual purchase cost. Flowers are delivered before Lucia's arrival if arrangements are fulfilled.\nReward: Flowers for Lucia. No guaranteed romantic outcome or cash reward.\nMISSION PASSED — Buy Flowers (JO002).\nNonrepeatable. Ordinary flower purchases remain available.}",
+    "type": "Mission",
+    "title": "Jason: Buy Flowers (JO002)",
+    "description": "Upon accepting:\n- Active: Buy Flowers (JO002)\n- Remove JO002 from Available.\n- Pin this Story Card.\n\nUpon completion:\n- Active: None\n- Completed: Add Buy Flowers (JO002)\n- Update Finances.\n- Personal Possessions: Record purchased bouquet and delivery status.\n- Unpin this Story Card.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Buy Lucia a Necklace (JO003),JO003",
+    "value": "{Mission: Buy Lucia a Necklace (JO003)\nJason Campaign only.\nBefore Lucia's release, Jason has an opportunity to purchase a personalized gift honoring her son, Tomas (Tommy).\nObjectives:\n- Visit The Siren's Chest jewelry store in Key Lento.\n- Order a gold necklace engraved with \"Tommy.\"\n- Pay $475 and arrange delivery to the safehouse.\nThe necklace remains Jason's possession until voluntarily gifted to Lucia. Track its actual delivery, ownership and location. No forced gift-giving or romantic outcome.\nReward: Tommy's Necklace. No cash reward.\nMISSION PASSED — Buy Lucia a Necklace (JO003).\nNonrepeatable.}",
+    "type": "Mission",
+    "title": "Jason: Buy Lucia a Necklace (JO003)",
+    "description": "Upon accepting:\n- Active: Buy Lucia a Necklace (JO003)\n- Remove JO003 from Available.\n- Pin this Story Card.\n\nUpon completion:\n- Active: None\n- Completed: Add Buy Lucia a Necklace (JO003)\n- Update Finances to reflect the $475 purchase, if not already recorded.\n- Personal Possessions: Add Tommy's Necklace (record delivery status and location).\n- Unpin this Story Card.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Get The Chop (JO004),JO004",
+    "value": "{Mission: Get The Chop (JO004)\nJason Campaign only.\nWhile preparing for Lucia's release, Jason has an opportunity to freshen up his appearance.\nObjectives:\n- Visit Barnacle Beauties in Key Lento.\n- Consult the stylist and select a hairstyle, facial hair style, hair color or facial hair color.\n- Purchase and apply at least one appearance change.\nHairstyles cost approximately $34–$66; other services vary. Deduct actual costs. Appearance choices are entirely player-directed.\nReward: Updated appearance. No cash reward.\nMISSION PASSED — Get The Chop (JO004).\nNonrepeatable. Salon services remain available.}",
+    "type": "Mission",
+    "title": "Jason: Get The Chop (JO004)",
+    "description": "Upon accepting:\n- Active: Get The Chop (JO004)\n- Remove JO004 from Available.\n- Pin this Story Card.\n\nUpon completion:\n- Active: None\n- Completed: Add Get The Chop (JO004)\n- Update Finances.\n- Update Character appearance.\n- Unpin this Story Card.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Get Lucia's Clothes (JO005),JO005",
+    "value": "{Mission: Get Lucia's Clothes (JO005)\nJason Campaign only.\nBefore Lucia's release, her friend Andy calls Jason from an unfamiliar number regarding Lucia's clothes.\nObjectives:\n- Visit Manatee's Rest in northern Key Lento.\n- Ask the bartender about Andy, who is cleaning tables.\n- Speak with Andy and accompany her to her vehicle.\n- Collect the bag of Lucia's clothes and secure it.\nReward: Bag of Lucia's Clothes. No cash reward.\nIf retained, the clothes can be offered to Lucia following her release, allowing her to change at The Rusty Anchor.\nMISSION PASSED — Get Lucia's Clothes (JO005).\nNonrepeatable.}",
+    "type": "Mission",
+    "title": "Jason: Get Lucia's Clothes (JO005)",
+    "description": "Upon accepting:\n- Active: Get Lucia's Clothes (JO005)\n- Remove JO005 from Available.\n- Pin this Story Card.\n\nUpon completion:\n- Active: None\n- Completed: Add Get Lucia's Clothes (JO005)\n- Personal Possessions: Add Bag of Lucia's Clothes (record storage location).\n- Unpin this Story Card.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Meditate with Lucia (JO006),JO006",
+    "value": "{Mission: Meditate with Lucia (JO006)\nJason Campaign only.\nDuring a quiet morning at home, Lucia mentions her intention to meditate and invites Jason to join her.\nObjectives:\n- Accept Lucia's invitation.\n- Accompany Lucia to the balcony or another suitable meditation space.\n- Participate in a meditation session.\n- Conclude the session naturally.\nAllow quiet companionship, optional conversation and light humor. Do not force emotional revelations, affection or intimacy.\nReward: Unlock Meditation activity if not already unlocked. No cash reward.\nMISSION PASSED — Meditate with Lucia (JO006).\nNonrepeatable. Ordinary meditation remains available.}",
+    "type": "Mission",
+    "title": "Jason: Meditate with Lucia (JO006)",
+    "description": "Upon accepting:\n- Active: Meditate with Lucia (JO006)\n- Remove JO006 from Available, if listed.\n- Pin this Story Card.\n\nUpon completion:\n- Active: None\n- Completed: Add Meditate with Lucia (JO006)\n- Unlocked Activities: Add Meditation, if not already listed.\n- Unpin this Story Card.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Clock Out (JO007),JO007",
+    "value": "{Mission: Clock Out (JO007)\nJason Campaign only.\nDuring daytime free roam, Lucia calls Jason after finishing work early at the Key Lento Community Center, requesting a ride home. Introduce when their relationship supports the request.\nObjectives:\n- Accept Lucia's request.\n- Reach the Community Center in a suitable vehicle before 4 PM.\n- Pick up Lucia and drive her home.\nEstablish the current time upon acceptance, allowing reasonable travel time. Missing the deadline after acceptance fails the mission. Declining is not failure.\nAllow natural conversation without forced romance or intimacy.\nReward: Lucia's appreciation. No cash reward.\nMISSION PASSED — Clock Out (JO007).\nNonrepeatable. Ordinary rides remain available.}",
+    "type": "Mission",
+    "title": "Jason: Clock Out (JO007)",
+    "description": "Upon accepting:\n- Active: Clock Out (JO007)\n- Remove JO007 from Available, if listed.\n- Pin this Story Card.\n\nUpon completion:\n- Active: None\n- Completed: Add Clock Out (JO007)\n- Unpin this Story Card.\n\nUpon failure:\n- Active: None\n- Failed: Add Clock Out (JO007)\n- Unpin this Story Card.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Veteran Hunted (JO008),JO008",
+    "value": "{Mission: Veteran Hunted (JO008)\nJason Campaign only.\nPrerequisite: Coffee Break (J032); contact from Bret Vogel.\nBret, an ex-army hunter operating Killtelligence, contacts Jason through WhatUp and invites him to his cabin near Mount Kalaga National Park.\nObjectives:\n- Meet Bret at his cabin.\n- Receive the Killtelligence SM-69 hunting rifle.\n- Accompany Bret on an introductory hunting expedition.\n- Track and study a deer, achieve a clean kill and return the carcass to Bret.\nBret introduces wildlife study, hunting techniques and Killtelligence contracts. Recognize previously acquired equipment and established wildlife knowledge.\nReward: $500 via BuckMe and Killtelligence SM-69.\nMISSION PASSED — VETERAN HUNTED (JO008)\nQUESTLINE UNLOCKED — BRET VOGEL\nMISSION MANAGEMENT: Follow Notes; resume sandbox gameplay.\nOptional. Nonrepeatable.}",
+    "type": "Mission",
+    "title": "Jason: Veteran Hunted (JO008)",
+    "description": "AVAILABILITY\nAvailable after Coffee Break (J032). Bret Vogel contacts Jason through WhatUp, inviting him to his cabin near Mount Kalaga National Park in Lummox County.\n\nUpon accepting:\n- Active: Veteran Hunted (JO008).\n- Remove JO008 from Available.\n- Pin this Story Card.\n\nUpon completion:\n- Active: None.\n- Completed: Add Veteran Hunted (JO008).\n- Unlocked Questlines: Add Bret Vogel.\n- Credit $500 to BuckMe Checking if not already received.\n- Add Killtelligence SM-69 to Personal Possessions if not already owned.\n- Record Bret Vogel as an established contact.\n- Unlock access to Killtelligence hunting contracts.\n- Record relevant wildlife observations and hunting experience.\n- Unpin this Story Card.\n\nTRIVIA & NOTES:\nVeteran Hunted is a Strangers & Freaks mission introducing Jason to Bret Vogel, hunting, wildlife study and Killtelligence. It is the introductory mission associated with Bret's 15 hunting contracts and contributes toward completion and trophy requirements in the original game.\n\nThis mission is not required for main campaign progression.",
+    "useForCharacterCreation": false
+  }
+]

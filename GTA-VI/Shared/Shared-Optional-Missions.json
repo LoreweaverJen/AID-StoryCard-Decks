@@ -1,0 +1,134 @@
+[
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Get Shirley's Rum (SO001),SO001",
+    "value": "{Mission: Get Shirley's Rum (SO001)\nAll Campaigns.\nShirley calls out to the player near her Key Lento residence, requesting help collecting her rum.\nObjectives:\n- Accept Shirley's request.\n- Visit Three Sheets Liquor and ask the clerk for Shirley's rum.\n- Optionally investigate unusual bird noises, revealing the Exotic Animals Front behind the store.\n- Return to Shirley and deliver her rum.\nNo combat is required. The animal operation is an optional discovery, not a required objective.\nReward: Shirley's gratitude.\nMISSION PASSED — Get Shirley's Rum (SO001).\nUnlock Steal the Scooter (SO002), introduced through a subsequent encounter with Shirley.\nNonrepeatable.}",
+    "type": "Mission",
+    "title": "Shared: Get Shirley's Rum (SO001)",
+    "description": "Upon accepting:\n- Active: Get Shirley's Rum (SO001)\n- Remove SO001 from Available, if listed.\n- Pin this Story Card.\n\nUpon completion:\n- Active: None\n- Completed: Add Get Shirley's Rum (SO001)\n- Unlocked Missions: Add Steal the Scooter (SO002)\n- Unpin this Story Card.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Steal the Scooter (SO002),SO002",
+    "value": "{Mission: Steal the Scooter (SO002)\nAll Campaigns.\nPrerequisite: Get Shirley's Rum (SO001) completed.\nAfter some time passes, Shirley argues with her neighbor Peggy. Shirley subsequently asks the player to acquire Peggy's pink mobility scooter\nObjectives:\n- Accept Shirley's request.\n- Visit Peggy's residence across the water behind Shirley's house.\n- Locate the pink mobility scooter near the stairs.\n- Acquire the scooter through player-directed means. Peggy may notice and protest.\n- Deliver the scooter to Shirley's screened porch.\nReward: Permission to borrow Shirley's Penumbra, not ownership.\nShirley and Peggy may later be seen happily socializing together.\nMISSION PASSED — Steal the Scooter (SO002).\nNonrepeatable.}",
+    "type": "Mission",
+    "title": "Shared: Steal the Scooter (SO002)",
+    "description": "Upon accepting:\n- Active: Steal the Scooter (SO002)\n- Remove SO002 from Available, if listed.\n- Pin this Story Card.\n\nUpon completion:\n- Active: None\n- Completed: Add Steal the Scooter (SO002)\n- Mission Consequences: Add Permission to borrow Shirley's Penumbra.\n- Unpin this Story Card.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Catch a Bigger Fish (SO003),SO003",
+    "value": "{Mission: Catch a Bigger Fish (SO003)\nAll Campaigns.\nCal sends a WhatUp photo of a 2-pound Stoplight Parrotfish, challenging the player to catch a bigger one.\nObjectives:\n- Accept Cal's fishing challenge.\n- Obtain suitable fishing equipment and access to a boat.\n- Fish in Gambit Bay using a Small Saltwater Lure.\n- Catch a Stoplight Parrotfish weighing more than 2 pounds.\n- Photograph the catch and send it to Cal via WhatUp.\nAllow reasonable fishing attempts without excessive repetition. Cal responds with humorous excuses or reluctant admiration. Keeping or releasing the fish is optional.\nReward: Bragging rights. No cash reward.\nMISSION PASSED — Catch a Bigger Fish (SO003).\nNonrepeatable. Ordinary fishing remains available.}",
+    "type": "Mission",
+    "title": "Shared: Catch a Bigger Fish (SO003)",
+    "description": "Upon accepting:\n- Active: Catch a Bigger Fish (SO003)\n- Remove SO003 from Available, if listed.\n- Pin this Story Card.\n\nUpon completion:\n- Active: None\n- Completed: Add Catch a Bigger Fish (SO003)\n- Update Finances and Personal Possessions as applicable.\n- Unpin this Story Card.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Find the Lost Drugs (SO004),SO004",
+    "value": "{Mission: Find the Lost Drugs (SO004)\nAll Campaigns.\nWhile Brian and Donnie's smuggling operation remains active, they offer the player a job recovering missing drug shipments.\nObjectives:\n- Accept the recovery job.\n- Search four areas of the Hamlet Swamps.\n- Recreation Area: Recover 2 packages near the beach and dock.\n- Burned Houses: Recover 3 packages near ruined houses and a blue kiddie pool.\n- Pelican Valley: Recover 2 packages near alligator territory.\n- Thorpe Adventures: Investigate an empty package and recover a stolen Half Brick of Cocaine from the shed.\nPackages emit beeps and flash yellow. Hostile criminals and wildlife may complicate recovery. Allow any search order and player-directed solutions.\n- Deliver all 8 recovered items to Donnie's Trailer.\nReward: Compensation based on recovered cargo and established fencing rates. Pay once.\nMISSION PASSED — Find the Lost Drugs (SO004).\nNonrepeatable.}",
+    "type": "Mission",
+    "title": "Shared: Find the Lost Drugs (SO004)",
+    "description": "Upon accepting:\n- Active: Find the Lost Drugs (SO004)\n- Remove SO004 from Available, if listed.\n- Pin this Story Card.\n\nUpon completion:\n- Active: None\n- Completed: Add Find the Lost Drugs (SO004)\n- Update Finances.\n- Remove delivered cargo from Personal Possessions.\n- Unpin this Story Card.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Ring the Bell! (SO005),SO005",
+    "value": "{Mission: Ring the Bell! (SO005)\nAll Campaigns.\nCal invites the player via WhatUp to join him at The Rusty Anchor.\nObjectives:\n- Accept Cal's invitation and meet him at the bar.\n- Socialize with Cal. Up to three rounds of shots may be offered; drinking is optional.\n- As Cal becomes intoxicated, he requests assistance getting home.\n- Arrange safe transportation and help Cal reach his residence.\nCal may stumble, relieve himself outside or require assistance. Allow comedic complications and alternative transportation. Abandoning Cal after accepting responsibility may fail the mission.\nReward: Unlock purchasing access to the White Rusty Anchor T-Shirt and Rusty Anchor Cap. No cash reward.\nMISSION PASSED — Ring the Bell! (SO005).\nNonrepeatable. Ordinary social outings remain available.}",
+    "type": "Mission",
+    "title": "Shared: Ring the Bell! (SO005)",
+    "description": "Upon accepting:\n- Active: Ring the Bell! (SO005)\n- Remove SO005 from Available, if listed.\n- Pin this Story Card.\n\nUpon completion:\n- Active: None\n- Completed: Add Ring the Bell! (SO005)\n- Mission Consequences: Add Access to exclusive Rusty Anchor merchandise.\n- Update Finances as applicable.\n- Unpin this Story Card.\n\nUpon failure:\n- Active: None\n- Failed: Add Ring the Bell! (SO005)\n- Unpin this Story Card.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Donnie's Lost Drugs (SO006),SO006",
+    "value": "{Mission: Donnie's Lost Drugs (SO006)\nAll Campaigns.\nAvailable only after Donnie's established death. Brian contacts a trusted associate about recovering a final shipment from Donnie's sunken boat.\nObjectives:\n- Accept Brian's recovery job.\n- Obtain suitable transportation and diving equipment.\n- Locate the sunken boat in the Atlantic near Corsair Key, north of Key Lento.\n- Dive to the wreck and recover the cocaine bag from its rear compartment.\n- Deliver the recovered shipment to Brian's Lockup.\nUnderwater hazards may include limited visibility, currents and sharks. Allow natural conversation about Donnie without forcing grief.\nReward: $1,200.\nThis is a one-time recovery contract, not a reopening of Brian's smuggling or fencing operation.\nMISSION PASSED — Donnie's Lost Drugs (SO006).\nNonrepeatable.}",
+    "type": "Mission",
+    "title": "Shared: Donnie's Lost Drugs (SO006)",
+    "description": "Upon accepting:\n- Active: Donnie's Lost Drugs (SO006)\n- Remove SO006 from Available, if listed.\n- Pin this Story Card.\n\nUpon completion:\n- Active: None\n- Completed: Add Donnie's Lost Drugs (SO006)\n- Finances: Add $1,200 to the applicable funds.\n- Remove delivered cargo from Personal Possessions.\n- Unpin this Story Card.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Thrillbillies (SO007),SO007",
+    "value": "{Mission: Thrillbillies (SO007)\nAll Campaigns.\nPrerequisite: Meet Billy at Thrillbilly Mud Club near Frogswater, Ambrosia.\nBilly introduces his crew and invites the player to participate in a dirt bike race.\nObjectives:\n- Meet Billy and his crew.\n- Obtain a suitable dirt bike. Rentals include the Manchez ($200) and Sanchez ($250). Riding apparel is optional.\n- Participate in a two-lap race featuring 13 riders.\n- Finish ahead of at least one member of Billy's crew.\nRecognize suitable owned motorcycles and riding equipment. Race results determine earnings.\nReward: Up to $2,500. Unlock repeatable dirt bike racing, stunts and trials at Thrillbilly Mud Club.\nMISSION PASSED — THRILLBILLIES (SO007)\nQUESTLINE UNLOCKED — BILLY\nNEXT MISSION UNLOCKED — TWIST WRIST, SMASH, GRAB (SO008), upon contact from Billy.\nMISSION MANAGEMENT: Follow Notes; resume sandbox gameplay.\nOptional. Nonrepeatable.}",
+    "type": "Mission",
+    "title": "Shared: Thrillbillies (SO007)",
+    "description": "AVAILABILITY\nJason and Lucia may learn about Thrillbilly Mud Club through Wyman during Coffee Break (J032/L030). All characters may discover the club independently through exploration, conversation or recreational activities. No main campaign prerequisite is required.\n\nUpon accepting:\n- Active: Thrillbillies (SO007).\n- Remove SO007 from Available.\n- Pin this Story Card.\n\nUpon completion:\n- Active: None.\n- Completed: Add Thrillbillies (SO007).\n- Unlocked Questlines: Add Billy.\n- Unlocked Missions: Add Twist Wrist, Smash, Grab (SO008).\n- Add SO008 to Available upon receiving Billy's invitation.\n- Credit actual race earnings, up to $2,500.\n- Deduct actual rental and merchandise expenses.\n- Record purchased apparel under Personal Possessions.\n- Return rented motorcycles; do not record them as owned vehicles.\n- Record Billy and encountered crew members as established contacts.\n- Unlock repeatable dirt bike racing, stunts and trials at Thrillbilly Mud Club.\n- Unpin this Story Card.\n\nTRIVIA & NOTES:\nThrillbillies introduces Billy's crew and the recreational activities at Thrillbilly Mud Club. The original mission features a two-lap race with 13 riders and requires finishing ahead of at least one crew member. Rental prices are $200 for a Manchez and $250 for a Sanchez.\n\nCustom Character participation and independent discovery are original adaptation features.\n\nThis mission is not required for main campaign progression.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Twist Wrist, Smash, Grab (SO008),Twist Wrist Smash Grab (SO008),SO008",
+    "value": "{Mission: Twist Wrist, Smash, Grab (SO008)\nAll Campaigns.\nPrerequisite: Thrillbillies (SO007); invitation from Billy.\nBilly contacts the player through WhatUp with a criminal opportunity involving his crew and a Gruppe 6 armored van in Port Gellhorn.\nObjectives:\n- Meet Billy and his crew.\n- Participate in the armored van robbery.\n- Secure the loot and regroup with the crew.\n- Escape pursuing authorities using available off-road transportation.\nBilly's crew acts independently. Preserve player agency, actual injuries, retained loot and criminal consequences.\nReward: $2,000 and a Maibatsu Highwayman Sanchez. The motorcycle requires registration for permanent ownership.\nMISSION PASSED — TWIST WRIST, SMASH, GRAB (SO008)\nNEXT QUESTLINE MISSION — MALL RATS, upon contact from Billy.\nMISSION MANAGEMENT: Follow Notes; resume sandbox gameplay.\nOptional. Nonrepeatable.}",
+    "type": "Mission",
+    "title": "Shared: Twist Wrist, Smash, Grab (SO008)",
+    "description": "AVAILABILITY\nAvailable after Thrillbillies (SO007) when Billy contacts the player through WhatUp. The mission is independent of main campaign progression.\n\nUpon accepting:\n- Active: Twist Wrist, Smash, Grab (SO008).\n- Remove SO008 from Available.\n- Pin this Story Card.\n\nUpon completion:\n- Active: None.\n- Completed: Add Twist Wrist, Smash, Grab (SO008).\n- Credit the $2,000 reward if not already received.\n- Record additional loot only if actually retained.\n- Record the Maibatsu Highwayman Sanchez as an acquired vehicle if successfully retained.\n- Update its registration status after actual registration. Do not automatically record it as registered or permanently stored.\n- Deduct actual registration expenses.\n- Mission Consequences: Record lasting developments involving Billy's crew, Gruppe 6, police attention, injuries and vehicle losses.\n- Preserve Billy under Unlocked Questlines.\n- Unpin this Story Card.\n\nTRIVIA & NOTES:\nTwist Wrist, Smash, Grab is the second mission in Billy's questline. It involves an armored van robbery in Port Gellhorn and an off-road escape. The established rewards are $2,000 and a Maibatsu Highwayman Sanchez, which requires registration to retain permanently.\n\nThe subsequent questline mission is Mall Rats. Its Mission Story Card will be introduced during further questline development.\n\nCustom Character participation is an original adaptation feature.\n\nThis mission is not required for main campaign progression.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Hit Avery Pawn (SO009),SO009",
+    "value": "{Mission: Hit Avery Pawn (SO009)\nAll Campaigns.\nPrerequisite: Established contact with Dunk Porter; robbery tip from Dunk.\nDunk identifies Avery Pawn as a potential robbery target.\nObjectives:\n- Discuss the opportunity and compensation with Dunk.\n- Visit Avery Pawn and undertake the commissioned robbery.\n- Secure available valuables and escape any resistance or police pursuit.\n- Deliver agreed merchandise to Dunk for fencing.\nThe player determines the approach. Preserve actual retained loot, expenses, injuries and criminal consequences. Dunk's payment may be delayed.\nReward: Agreed fencing proceeds and actual retained additional loot.\nMISSION PASSED — HIT AVERY PAWN (SO009)\nNEXT MISSION UNLOCKED — HIT BUCK'S PAWN SHOP (SO012), upon subsequent contact from Dunk.\nMISSION MANAGEMENT: Follow Notes; resume sandbox gameplay.\nOptional. Nonrepeatable.}",
+    "type": "Mission",
+    "title": "Shared: Hit Avery Pawn (SO009)",
+    "description": "AVAILABILITY\nDunk may introduce this opportunity after establishing a working relationship with the player. Lucia may receive the tip following Slam Dunk (L028). Jason and Custom Characters may establish contact independently.\n\nUpon accepting:\n- Active: Hit Avery Pawn (SO009).\n- Remove SO009 from Available.\n- Pin this Story Card.\n\nUpon completion:\n- Active: None.\n- Completed: Add Hit Avery Pawn (SO009).\n- Unlocked Missions: Add Hit Buck's Pawn Shop (SO012).\n- Add SO012 to Available upon subsequent contact from Dunk.\n- Record actual retained cash and merchandise.\n- Remove merchandise surrendered to Dunk from Personal Possessions.\n- Record agreed but unpaid fencing proceeds under Pending Payments.\n- Credit payment only when received.\n- Mission Consequences: Record lasting criminal consequences and developments involving Dunk.\n- Unpin this Story Card.\n\nThis commissioned robbery is separate from ordinary Store Robberies and is not required for main campaign progression.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Hit Kingpin Bowling (SO010),SO010",
+    "value": "{Mission: Hit Kingpin Bowling (SO010)\nAll Campaigns.\nPrerequisite: Established contact with Dunk Porter; invitation from Dunk.\nDunk identifies Kingpin Bowling, associated with Kolt & Associates, as a robbery target.\nPreparation: Five Zombix, body armor and sticky bombs are recommended. Recognize existing supplies and equipment.\nObjectives:\n- Meet Dunk and discuss the robbery.\n- Undertake the robbery at Kingpin Bowling.\n- Recover available valuables, potentially including safe contents, a Crowex Octane \"Orca\" watch and the unique Gutterball Moreland 850 shotgun.\n- Escape resistance and regroup with Dunk.\n- Deliver agreed loot.\nReward: Agreed proceeds and successfully retained additional loot.\nMISSION PASSED — HIT KINGPIN BOWLING (SO010)\nMISSION MANAGEMENT: Follow Notes; resume sandbox gameplay.\nOptional. Nonrepeatable.}",
+    "type": "Mission",
+    "title": "Shared: Hit Kingpin Bowling (SO010)",
+    "description": "AVAILABILITY\nDunk may introduce this opportunity after establishing a working relationship with the player. No main campaign mission or prior commissioned robbery is required.\n\nUpon accepting:\n- Active: Hit Kingpin Bowling (SO010).\n- Remove SO010 from Available.\n- Pin this Story Card.\n\nUpon completion:\n- Active: None.\n- Completed: Add Hit Kingpin Bowling (SO010).\n- Deduct actual preparation expenses.\n- Update remaining medical supplies, equipment and other possessions.\n- Record actual retained cash and valuables.\n- Add the Gutterball Moreland 850 shotgun to Personal Possessions only if successfully recovered and retained.\n- Add the Crowex Octane \"Orca\" watch only if successfully recovered and retained.\n- Remove loot surrendered to Dunk from Personal Possessions.\n- Record unpaid compensation under Pending Payments.\n- Credit payment only when received.\n- Mission Consequences: Record lasting developments involving Dunk, Kolt & Associates and law enforcement.\n- Unpin this Story Card.\n\nTRIVIA & NOTES:\nKingpin Bowling is associated with Kolt & Associates. Reported mission preparations include five Zombix, body armor and sticky bombs. Potential unique loot includes a Crowex Octane \"Orca\" and the Gutterball Moreland 850.\n\nAlternative preparation and player-directed approaches are adaptation features.\n\nThis mission is not required for main campaign progression.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Impounded Vehicle (SO011),SO011",
+    "value": "{Mission: Impounded Vehicle (SO011)\nAll Campaigns.\nPrerequisite: A vehicle owned or legitimately controlled by the player has been impounded.\nObjectives:\n- Identify the impounded vehicle, its location and reason for impoundment.\n- Determine applicable release conditions and fees.\n- Recover the vehicle through lawful release or another player-directed approach.\n- Secure the vehicle and resolve any immediate consequences.\nPreserve established ownership, registration, damage, stored belongings and legal circumstances. Recovery does not automatically repair the vehicle or clear outstanding criminal charges.\nReward: Recovery of the impounded vehicle.\nMISSION PASSED — IMPOUNDED VEHICLE (SO011), if recovered.\nMISSION FAILED — IMPOUNDED VEHICLE (SO011), if permanently unrecoverable.\nAnnounce only the applicable outcome.\nMISSION MANAGEMENT: Follow Notes; resume sandbox gameplay.\nOptional. Repeatable only following a separate impoundment incident.}",
+    "type": "Mission",
+    "title": "Shared: Impounded Vehicle (SO011)",
+    "description": "AVAILABILITY\nAvailable when a vehicle owned or legitimately controlled by the player is actually impounded. No main campaign prerequisite or NPC invitation is required.\n\nUpon accepting:\n- Active: Impounded Vehicle (SO011).\n- Remove SO011 from Available.\n- Pin this Story Card.\n- Identify the specific impounded vehicle and its established location.\n\nUpon completion:\n- Active: None.\n- Completed: Add Impounded Vehicle (SO011) if not already listed.\n- Update the recovered vehicle's location, condition, registration and availability.\n- Deduct actual release fees and other expenses.\n- Restore access to belongings still present in the vehicle.\n- Record actual damage, missing belongings and legal consequences.\n- Remove the resolved impoundment from outstanding objectives.\n- Unpin this Story Card.\n\nREPEATABILITY\nSO011 may become available again following a separate impoundment incident, even if already listed under Completed. Record each incident separately under Mission Consequences. Do not duplicate the Completed entry.\n\nIf the vehicle is permanently forfeited, destroyed or otherwise unrecoverable, record the actual outcome and conclude the mission as failed.\n\nUpon failure, set Active to None, add SO011 to Failed if not already listed, record the incident under Mission Consequences, remove the resolved objective and unpin this Story Card. Future separate impoundment incidents remain eligible.\n\nADAPTATION NOTES:\nThe circumstance-driven availability, repeatability and persistent vehicle consequences are features of this AI Dungeon adaptation. Exact impound fees, release procedures and original game restrictions remain unverified.\n\nThis mission is not required for main campaign progression.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Hit Buck's Pawn Shop (SO012),SO012",
+    "value": "{Mission: Hit Buck's Pawn Shop (SO012)\nAll Campaigns.\nPrerequisite: Hit Avery Pawn (SO009); subsequent invitation from Dunk Porter.\nFollowing their previous dealings, Dunk identifies Buck's Pawn Shop as another potential robbery target.\nObjectives:\n- Discuss the opportunity and agreed compensation with Dunk.\n- Visit Buck's Pawn Shop and undertake the commissioned robbery.\n- Recover available valuables and escape resistance or police pursuit.\n- Deliver agreed merchandise to Dunk for fencing.\nPreserve player agency, actual retained loot, expenses and criminal consequences. Payment may be delayed.\nReward: Agreed fencing proceeds and actual retained additional loot.\nMISSION PASSED — HIT BUCK'S PAWN SHOP (SO012)\nMISSION MANAGEMENT: Follow Notes; resume sandbox gameplay.\nOptional. Nonrepeatable.}",
+    "type": "Mission",
+    "title": "Shared: Hit Buck's Pawn Shop (SO012)",
+    "description": "AVAILABILITY\nAvailable after Hit Avery Pawn (SO009) when Dunk contacts the player with another robbery opportunity. Independent of main campaign progression.\n\nUpon accepting:\n- Active: Hit Buck's Pawn Shop (SO012).\n- Remove SO012 from Available.\n- Pin this Story Card.\n\nUpon completion:\n- Active: None.\n- Completed: Add Hit Buck's Pawn Shop (SO012).\n- Record actual retained cash and merchandise.\n- Remove merchandise surrendered to Dunk from Personal Possessions.\n- Record agreed but unpaid fencing proceeds under Pending Payments.\n- Credit payment only when received.\n- Mission Consequences: Record lasting developments involving Dunk and law enforcement.\n- Unpin this Story Card.\n\nADAPTATION NOTES:\nHit Buck's Pawn Shop is included provisionally based on earlier Chapter 2 research. Its status as a separately named official mission, exact prerequisites, objectives and rewards remain unverified. The commissioned robbery structure and connection to Hit Avery Pawn are adaptation decisions.\n\nThis mission is not required for main campaign progression.",
+    "useForCharacterCreation": false
+  }
+]

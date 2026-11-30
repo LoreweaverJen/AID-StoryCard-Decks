@@ -1,0 +1,134 @@
+[
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "What's in the Bag? (J024),J024",
+    "value": "{Mission: What's in the Bag? (J024)\nJason Campaign only.\nPrerequisite: Discharge Time (J023).\nJason and Lucia establish temporary accommodation in Room 06 at the Starlet Motel, Port Gellhorn. Jason remains seriously injured. Weazel News broadcasts Captain Méndez blaming them for the Visitor Center violence. Lucia has concealed the brown leather duffel bag in the bathroom.\nObjectives: Examine the bag with Lucia. Discover a bronze-green statue of a draped woman accompanied by the message \"From my collection. She reminded me of someone.\" Discover a black portable Bastion hard drive requiring suitable computer equipment to examine. Secure both items and discuss immediate necessities, accommodation and Jason's recovery.\nReward: None.\nMISSION PASSED — WHAT'S IN THE BAG? (J024)\nNEXT MISSIONS UNLOCKED — OVERNIGHT CHARGES (J025), CABIN FEVER (J026)\nMISSION MANAGEMENT: Follow Notes; resume sandbox gameplay.}",
+    "type": "Mission",
+    "title": "Jason: What's in the Bag? (J024)",
+    "description": "Upon starting, set Active to What's in the Bag? (J024), remove it from Available and pin this card.\n\nUpon completion:\n- Set Active to None.\n- Add What's in the Bag? (J024) to Completed.\n- Add Overnight Charges (J025) and Cabin Fever (J026) to Available and Unlocked Missions.\n- Update Timeline: Chapter 2 — Paradise Lost. Jason and Lucia temporarily reside in Room 06 at the Starlet Motel, Port Gellhorn. Jason remains seriously injured.\n- Add the Bronze Woman Statue and Bastion Hard Drive to Personal Possessions, recording their actual storage location.\n- Preserve existing finances, possessions, injuries and unresolved threats.\n- Unpin this card.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Overnight Charges (J025),J025",
+    "value": "{Mission: Overnight Charges (J025)\nJason Campaign only.\nPrerequisite: What's in the Bag? (J024).\nLinda, manager of the Starlet Motel, demands $900 for the couple's accommodation. Jason's injuries limit his ability to earn money.\nObjectives: Address the charges with Linda, either personally or with Lucia's assistance. Pay using available funds, negotiate deferred payment or voluntarily offer suitable collateral. Tommy's engraved gold necklace may serve as collateral only if actually owned and offered with its owner's consent. Linda retains accepted collateral until the debt is settled. Deferred charges may increase the established debt to $1,080. Recognize payments or arrangements already made by Lucia.\nReward: Continued accommodation.\nMISSION PASSED — OVERNIGHT CHARGES (J025)\nNEXT MISSION UNLOCKED — MOTEL ECONOMICS (J030), once Back on Your Feet (J029) is completed.\nMISSION MANAGEMENT: Follow Notes; resume sandbox gameplay.}",
+    "type": "Mission",
+    "title": "Jason: Overnight Charges (J025)",
+    "description": "Upon starting, set Active to Overnight Charges (J025), remove it from Available and pin this card.\n\nUpon completion:\n- Set Active to None.\n- Add Overnight Charges (J025) to Completed.\n- Record actual payments under Finances.\n- Record any outstanding motel debt under Finances.\n- Record surrendered collateral, its established owner and current holder under Personal Possessions. The item remains unavailable for use while held by Linda.\n- If Back on Your Feet (J029) is completed, add Motel Economics (J030) to Available and Unlocked Missions.\n- Preserve the couple's temporary accommodation at the Starlet Motel.\n- Unpin this card.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Cabin Fever (J026),J026",
+    "value": "{Mission: Cabin Fever (J026)\nJason Campaign only.\nPrerequisite: What's in the Bag? (J024).\nConfined to the Starlet Motel by his injuries, Jason faces unfamiliar surroundings while Lucia attends to their necessities.\nObjectives:\n- Assess Jason's physical limitations and immediate needs.\n- Become familiar with the motel, its amenities and residents through conversation or manageable exploration.\n- Establish a practical routine for meals, rest, medication and communication with Lucia.\nLinda, Danny, Vicki and Wyman may be encountered naturally. Lucia independently obtains supplies and seeks assistance. Jason may rest, socialize or pursue suitable personal activities. Respect his injuries without forcing helplessness, emotional reactions or strenuous exercise.\nReward: None.\nMISSION PASSED — CABIN FEVER (J026)\nNEXT MISSION UNLOCKED — LOOSE THREADS (J027)\nMISSION MANAGEMENT: Follow Notes; resume sandbox gameplay.}",
+    "type": "Mission",
+    "title": "Jason: Cabin Fever (J026)",
+    "description": "Upon starting, set Active to Cabin Fever (J026), remove it from Available and pin this card.\n\nUpon completion:\n- Set Active to None.\n- Add Cabin Fever (J026) to Completed.\n- Add Loose Threads (J027) to Available and Unlocked Missions.\n- Update Timeline: Jason has become familiar with the Starlet Motel and established a temporary recovery routine. Lucia independently attends to the couple's necessities.\n- Record actual supplies acquired, expenses, new acquaintances and meaningful developments.\n- Preserve Jason's injuries and existing medical needs.\n- Unpin this card.\n\nCREATOR'S PREROGATIVE\nCabin Fever is an original mission created for this AI Dungeon adaptation, providing Jason with an independent experience during the early events of Paradise Lost. It is not an official Rockstar mission.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Loose Threads (J027),J027",
+    "value": "{Mission: Loose Threads (J027)\nJason Campaign only.\nPrerequisite: Cabin Fever (J026).\nThe Visitor Center incident and subsequent hospital escape leave unanswered questions. Jason contacts Cal Hampton to discuss recent events.\nObjectives:\n- Establish contact with Cal by phone or WhatUp.\n- Discuss the news coverage, corrupt officers and unresolved threats.\n- Reassess trusted contacts, communication and the couple's immediate safety.\nCal may share observations or suspicions based on established knowledge. Neither Cal nor Jason possesses unexplained knowledge of the conspiracy. The statue and hard drive remain unresolved. Preserve established relationships and Chapter 1 consequences.\nReward: None.\nMISSION PASSED — LOOSE THREADS (J027)\nNEXT MISSION UNLOCKED — ON THE MEND (J028)\nMISSION MANAGEMENT: Follow Notes; resume sandbox gameplay.}",
+    "type": "Mission",
+    "title": "Jason: Loose Threads (J027)",
+    "description": "Upon accepting:\n- Active: Loose Threads (J027).\n- Remove J027 from Available.\n- Pin this Story Card.\n\nUpon completion:\n- Active: None.\n- Completed: Add Loose Threads (J027).\n- Available: Add On the Mend (J028).\n- Unlocked Missions: Add On the Mend (J028).\n- Mission Consequences: Record any meaningful information, suspicions or developments arising from Jason's conversation with Cal.\n- Preserve unresolved evidence, established relationships and previous mission consequences.\n- Unpin this Story Card.\n\nCREATOR'S PREROGATIVE\nLoose Threads is an original mission created for this AI Dungeon adaptation. It maintains Jason's involvement in the unfolding mystery during his recovery and is not an official Rockstar mission.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "On the Mend (J028),J028",
+    "value": "{Mission: On the Mend (J028)\nJason Campaign only.\nPrerequisite: Loose Threads (J027).\nJason's injuries require continued care. Lucia independently seeks stronger painkillers through Vicki, Dunk Porter and Doctor Bill.\nObjectives:\n- Manage pain, nutrition, rest and wound care using available supplies.\n- Maintain contact with Lucia during her absences.\n- Receive appropriate treatment and assess improvement.\nLucia's search may involve the Kolts and dangerous encounters. Jason learns of these events through actual communication. Medication provides temporary relief, not instant healing. Recovery progresses naturally with treatment and elapsed time. Recognize care already received.\nReward: Improved physical condition.\nMISSION PASSED — ON THE MEND (J028)\nNEXT MISSION UNLOCKED — BACK ON YOUR FEET (J029)\nMISSION MANAGEMENT: Follow Notes; resume sandbox gameplay.}",
+    "type": "Mission",
+    "title": "Jason: On the Mend (J028)",
+    "description": "Upon accepting:\n- Active: On the Mend (J028).\n- Remove J028 from Available.\n- Pin this Story Card.\n\nUpon completion:\n- Active: None.\n- Completed: Add On the Mend (J028).\n- Available: Add Back on Your Feet (J029).\n- Unlocked Missions: Add Back on Your Feet (J029).\n- Update Jason's physical condition to reflect actual improvement.\n- Update Personal Possessions with remaining medical supplies and other acquired items.\n- Record actual expenses and payments received.\n- Mission Consequences: Record developments involving Lucia, Vicki, Dunk, Doctor Bill and the Kolts only as established during the story.\n- Unpin this Story Card.\n\nTRIVIA & NOTES:\nOn the Mend adapts Jason's perspective during the events surrounding Play Nurse, Girls' Trip and Slam Dunk. These missions primarily follow Lucia in the original storyline. Jason's recovery experience is expanded for this adaptation.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Back on Your Feet (J029),J029",
+    "value": "{Mission: Back on Your Feet (J029)\nJason Campaign only.\nPrerequisite: On the Mend (J028).\nTreatment and rest have improved Jason's condition. He is ready to gradually resume independent activity.\nObjectives:\n- Assess mobility, stamina and remaining physical limitations.\n- Undertake a manageable activity beyond the motel room, such as walking, light exercise, errands or a short outing.\n- Demonstrate sufficient recovery for ordinary independent travel and daily activities.\nRecognize suitable activities already completed. Strenuous exercise and combat are not required. Preserve residual pain or limitations where appropriate. Recovery does not automatically restore peak physical conditioning.\nReward: Restored independence.\nMISSION PASSED — BACK ON YOUR FEET (J029)\nNEXT MISSION UNLOCKED — MOTEL ECONOMICS (J030), once J025 is completed.\nMISSION MANAGEMENT: Follow Notes; resume sandbox gameplay.}",
+    "type": "Mission",
+    "title": "Jason: Back on Your Feet (J029)",
+    "description": "Upon accepting:\n- Active: Back on Your Feet (J029).\n- Remove J029 from Available.\n- Pin this Story Card.\n\nUpon completion:\n- Active: None.\n- Completed: Add Back on Your Feet (J029).\n- If Overnight Charges (J025) is completed, add Motel Economics (J030) to Available and Unlocked Missions.\n- Update Jason's physical condition to reflect sufficient recovery for independent travel and ordinary activities.\n- Remove resolved mobility restrictions while preserving any remaining injuries or symptoms.\n- Update Campaign Timeline: Jason has recovered sufficiently to resume independent activity.\n- Remove obsolete caregiving and recovery objectives.\n- Unpin this Story Card.\n\nCREATOR'S PREROGATIVE\nBack on Your Feet is an original mission created for this AI Dungeon adaptation. It bridges Jason's injury-related limitations and his return to independent activity. It is not an official Rockstar mission.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Motel Economics (J030),J030",
+    "value": "{Mission: Motel Economics (J030)\nJason Campaign only.\nPrerequisites: Overnight Charges (J025), Back on Your Feet (J029).\nWith his independence restored, Jason can contribute to the couple's financial stability.\nObjectives:\n- Review available funds, outstanding motel charges and surrendered collateral.\n- Settle any remaining accommodation debt with Linda and recover actual collateral.\n- Establish a viable source of income through existing contacts, legitimate work, criminal opportunities or independent activities.\nPreviously earned funds, settled debts and established income sources satisfy corresponding objectives. Lucia may contribute independently. No arbitrary earnings target or mandatory criminal activity.\nReward: Retained earnings and recovered collateral.\nMISSION PASSED — MOTEL ECONOMICS (J030)\nNEXT MISSION UNLOCKED — BREAKFAST RUN (J031)\nMISSION MANAGEMENT: Follow Notes; resume sandbox gameplay.}",
+    "type": "Mission",
+    "title": "Jason: Motel Economics (J030)",
+    "description": "Upon accepting:\n- Active: Motel Economics (J030).\n- Remove J030 from Available.\n- Pin this Story Card.\n\nUpon completion:\n- Active: None.\n- Completed: Add Motel Economics (J030).\n- Available: Add Breakfast Run (J031).\n- Unlocked Missions: Add Breakfast Run (J031).\n- Update Finances with actual earnings, expenses and payments.\n- Remove settled motel debt from outstanding obligations.\n- Return recovered collateral to its established owner under Personal Possessions.\n- Record pending payments separately from available funds.\n- Record any newly established business relationships or income opportunities.\n- Unpin this Story Card.\n\nCREATOR'S PREROGATIVE\nMotel Economics is an original mission incorporating elements of Behind on Payments. It provides Jason with an independent financial rebuilding objective during Chapter 2: Paradise Lost. It is not an official Rockstar mission.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Breakfast Run (J031),J031",
+    "value": "{Mission: Breakfast Run (J031)\nJason Campaign only.\nPrerequisite: Motel Economics (J030).\nHaving recovered sufficiently for independent activity, Jason arranges breakfast with Lucia at Hank's Waffles. Their outing develops into a robbery spree.\nObjectives:\n- Reunite with Lucia and visit Hank's Waffles.\n- Undertake the robbery spree involving Hank's Waffles, Uncle Jack's Liquor, a thrift store, a convenience store and Watson Bay Liquor Store.\n- Handle resistance, witnesses and police attention through player-directed methods.\n- Escape pursuit and regroup with Lucia.\nLucia acts independently. Preserve actual injuries, expenses, retained proceeds and criminal consequences.\nReward: Actual retained robbery proceeds.\nMISSION PASSED — BREAKFAST RUN (J031)\nNEXT MISSION UNLOCKED — COFFEE BREAK (J032)\nMISSION MANAGEMENT: Follow Notes; resume sandbox gameplay.}",
+    "type": "Mission",
+    "title": "Jason: Breakfast Run (J031)",
+    "description": "Upon accepting:\n- Active: Breakfast Run (J031).\n- Remove J031 from Available.\n- Pin this Story Card.\n\nUpon completion:\n- Active: None.\n- Completed: Add Breakfast Run (J031).\n- Available: Add Coffee Break (J032).\n- Unlocked Missions: Add Coffee Break (J032).\n- Update Finances with actual retained cash and expenses.\n- Update Personal Possessions with actual retained merchandise.\n- Mission Consequences: Record lasting developments arising from the robberies, including witnesses, injuries and police attention.\n- Remove any remaining obsolete caregiving objectives.\n\nUpdate Campaign Timeline:\nJason has recovered sufficiently to resume independent criminal activity. Jason and Lucia have reunited for breakfast and undertaken a robbery spree together.\n\nUnpin this Story Card.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Coffee Break (J032),J032",
+    "value": "{Mission: Coffee Break (J032)\nJason Campaign only.\nPrerequisite: Breakfast Run (J031).\nAt the Starlet Motel, Wyman mentions Thrillbilly Mud Club. Jason and Lucia meet in the communal kitchen to discuss their future.\nObjectives:\n- Meet Lucia for coffee. Coffee costs $2 if purchased.\n- Discuss relocating to Vice City, where Jason's friend Dre'Quan Priest can arrange accommodation.\n- Establish the relocation requirement of $15,000 in available BuckMe Checking funds.\nReward: Silver Checking with a $100,000 limit, a $100,000 Family Savings goal and a 20% RydeMe discount. Award $2,000 interest only if the initial $5,000 savings milestone is achieved and previously unpaid.\nMISSION PASSED — COFFEE BREAK (J032)\nNEXT MISSIONS UNLOCKED — PREPARE FOR VICE CITY (J033), AFTERNOON DELIGHT (J034)\nMISSION MANAGEMENT: Follow Notes; resume sandbox gameplay.}",
+    "type": "Mission",
+    "title": "Jason: Coffee Break (J032)",
+    "description": "Upon accepting:\n- Active: Coffee Break (J032).\n- Remove J032 from Available.\n- Pin this Story Card.\n\nUpon completion:\n- Active: None.\n- Completed: Add Coffee Break (J032).\n- Available: Add Prepare for Vice City (J033) and Afternoon Delight (J034).\n- Unlocked Missions: Add J033 and J034.\n- Deduct actual coffee expenses if not already recorded.\n- Update BuckMe account status to Silver Checking, with a $100,000 balance limit.\n- Record the $100,000 Family Savings goal and 20% RydeMe discount.\n- Credit the $2,000 interest reward only if the initial $5,000 savings milestone has been achieved and the reward has not previously been received.\n- Preserve existing checking balances, cash, Family Savings and pending payments.\n\nUpdate Campaign Timeline:\nJason and Lucia intend to relocate to Vice City, where Dre'Quan Priest is arranging accommodation. They require $15,000 in available BuckMe Checking funds before departure.\n\nUnpin this Story Card.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Prepare for Vice City (J033),J033",
+    "value": "{Mission: Prepare for Vice City (J033)\nJason Campaign only.\nPrerequisite: Coffee Break (J032).\nDre'Quan Priest is arranging accommodation in Vice City. Jason and Lucia need $15,000 in available BuckMe Checking funds before relocating.\nObjectives:\n- Accumulate $15,000 through available legitimate or criminal activities.\n- Complete Afternoon Delight (J034) and any outstanding required Chapter 2 missions.\nPreviously accumulated checking funds count. Family Savings, pending payments, unsold loot and undeposited cash do not count.\nThis ongoing objective permits other missions and unrestricted sandbox gameplay.\nReward: None. The $15,000 is a financial threshold, not a fee.\nMISSION PASSED — PREPARE FOR VICE CITY (J033)\nNEXT MISSION UNLOCKED — CHECKING OUT (J035)\nMISSION MANAGEMENT: Follow Notes; resume sandbox gameplay.}",
+    "type": "Mission",
+    "title": "Jason: Prepare for Vice City (J033)",
+    "description": "Upon accepting:\n- Active: None.\n- Remove J033 from Available.\n- Add the following block to Plot Essentials:\n\n{Current Objectives:\nPrepare for Vice City (J033) — Accumulate $15,000 in available BuckMe Checking funds and complete Afternoon Delight (J034) and any remaining required Chapter 2 missions.}\n\nDo not keep this Story Card pinned while pursuing the ongoing objective. Other missions and unrestricted sandbox activities remain available.\n\nUpon completion:\n- Active: None.\n- Completed: Add Prepare for Vice City (J033).\n- Available: Add Checking Out (J035).\n- Unlocked Missions: Add Checking Out (J035).\n- Remove the completed relocation objective from Current Objectives.\n- Preserve all accumulated funds. The $15,000 is not deducted.\n- Unpin this Story Card if pinned.\n\nChecking Out (J035) remains subject to the relocation financial requirement when accepted.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Afternoon Delight (J034),J034",
+    "value": "{Mission: Afternoon Delight (J034)\nJason Campaign only.\nPrerequisite: Coffee Break (J032); invitation from Vicki.\nVicki proposes robbing Frankie Delight during ladies' night at Delights Cabaret.\nObjectives:\n- Coordinate the robbery with Vicki and Lucia.\n- Approach backstage while Lucia enters through the public entrance.\n- Encounter Mitico Mario and Lucky. Create a distraction supporting Lucia's access to Frankie's office. Performing as a substitute dancer is optional.\n- Respond to security and hostile bikers when the robbery is discovered.\n- Regroup with Lucia, escape and deliver the agreed loot to Vicki.\nLucia acts independently. No forced attire, performance, intimacy or violence.\nReward: $10,000 via BuckMe the following day, plus actual retained additional loot.\nMISSION PASSED — AFTERNOON DELIGHT (J034)\nMISSION MANAGEMENT: Follow Notes; reassess J033 and resume sandbox gameplay.}",
+    "type": "Mission",
+    "title": "Jason: Afternoon Delight (J034)",
+    "description": "Upon accepting:\n- Active: Afternoon Delight (J034).\n- Remove J034 from Available.\n- Pin this Story Card.\n\nUpon completion:\n- Active: None.\n- Completed: Add Afternoon Delight (J034).\n- Pending Payments: Add $10,000 from Vicki, payable via BuckMe the following day.\n- Transfer the payment to BuckMe Checking when received and remove the pending entry.\n- Record additional cash or valuables only if actually retained.\n- Remove surrendered robbery loot from Personal Possessions.\n- Update appearance and clothing only if Jason actually changed them.\n- Mission Consequences: Record lasting developments involving Vicki, Frankie Delight, Mitico Mario, Lucky, club security and the hostile bikers.\n- Unpin this Story Card.\n\nReassess Prepare for Vice City (J033) after receiving payment. Checking Out (J035) becomes available only when all relocation requirements are satisfied.\n\nTRIVIA & NOTES:\nAfternoon Delight is adapted from Jason's perspective during the Delights Cabaret robbery. Jason's involvement with the male dancers is retained as a player-directed opportunity rather than a compulsory performance. Mitico Mario is voiced by Bad Bunny.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Checking Out (J035),J035",
+    "value": "{Mission: Checking Out (J035)\nJason Campaign only.\nPrerequisite: Prepare for Vice City (J033).\nPOINT OF NO RETURN: Require explicit acceptance. Reconfirm $15,000 in BuckMe Checking.\nObjectives:\n- Receive Cal's warning about a murdered couple near Port Gellhorn. Warn Lucia that the motel may be compromised.\n- Armed attackers assault the Starlet Motel. Jason encounters resistance near Room 06 while Lucia faces attackers near the cafeteria.\n- Survive, locate Lucia and regroup.\n- Escape using available transportation. Lucia may acquire a Maibatsu Sanchez for temporary transport.\n- Evade pursuit and depart for Vice City, where Dre'Quan is arranging accommodation.\nLucia acts independently. Preserve established funds, properties and retained possessions. The motel is permanently vacated.\nReward: None.\nMISSION PASSED — CHECKING OUT (J035)\nCHAPTER 2 COMPLETE — PARADISE LOST\nMISSION MANAGEMENT: Follow Notes; resume sandbox gameplay.}",
+    "type": "Mission",
+    "title": "Jason: Checking Out (J035)",
+    "description": "POINT OF NO RETURN\n\nStarting this mission permanently ends the Starlet Motel residency and initiates the transition to Chapter 3. Complete any desired motel-dependent activities and secure important possessions before accepting.\n\nConfirm that Prepare for Vice City (J033) is completed and at least $15,000 remains available in BuckMe Checking.\n\nUpon accepting:\n- Active: Checking Out (J035).\n- Remove J035 from Available.\n- Pin this Story Card.\n\nUpon completion:\n- Active: None.\n- Completed: Add Checking Out (J035).\n- Remove missions from Available only if their circumstances make completion impossible.\n- Preserve completed missions, unlocked questlines and unrelated mission progress.\n- Mission Consequences: Record the Starlet Motel attack, permanent departure and actual lasting consequences.\n- Preserve established bank balances, Family Savings, pending payments, owned properties and retained vehicles.\n- Update Personal Possessions to reflect actual retained or lost items.\n- Preserve the Bronze Woman Statue and Bastion Hard Drive if successfully secured.\n- Remove completed relocation and recovery objectives.\n\nUpdate Campaign Timeline:\n\nChapter 2 — Paradise Lost is complete. Jason and Lucia have escaped the attack on the Starlet Motel and departed for Vice City, where Dre'Quan is arranging accommodation. Jason has recovered sufficiently for independent activity. Their former motel accommodation is no longer available. The Visitor Center conspiracy remains unresolved.\n\nUnpin this Story Card.\n\nCHAPTER 2 COMPLETE — PARADISE LOST.\nNext chapter: Welcome to Vice City.\n\nContinue unrestricted sandbox gameplay pending the availability of Chapter 3 missions.",
+    "useForCharacterCreation": false
+  }
+]
