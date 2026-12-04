@@ -1,0 +1,35 @@
+[
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Killer Karen (SO016),SO016,Killer Karen,Serial Killer Karen,Lake Bonner Investigation",
+    "value": "{Mission: Killer Karen (SO016)\nAll Campaigns. Optional. Nonrepeatable.\nDiscover unusual crime scenes at Lake Bonner late at night. Examine White Wash, Garden Waste and Filthy Fornicator in any order. Then investigate Noise Pollution using an available Cut-Off Tool. Follow the evidence to its source. Allow player-directed investigation and resolution. Preserve actual evidence, possessions, relationships and injuries.\nReward: No fixed payment.\nRecord resolution; resume sandbox gameplay.}",
+    "type": "Mission",
+    "title": "Shared: Killer Karen (SO016)",
+    "description": "TRIVIA & NOTES:\n\nKiller Karen is an unmarked optional investigation in GTA VI's Lake Bonner neighborhood, satirizing excessive homeowners' association regulations.\n\nThe investigation involves four discoveries and requires the Cut-Off Tool for one of its stages. The original encounter offers no dedicated financial reward.\n\nOur adaptation supports alternative investigative approaches and player-directed resolutions.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Search for the Skunk Ape (SO015),SO015,Search for Skunk Ape,Skunk Apeology 101,Kirk's Flyer",
+    "value": "{Mission: Search for the Skunk Ape (SO015)\nAll Campaigns. Optional. Nonrepeatable.\nPrerequisite: Discover Kirk's flyer and contact him.\nMeet Kirk near Pelican River after dark. Follow his drone, investigate sounds, feeding remains and claw marks, then examine the tree effigy. Respond to wildlife and return safely if possible. Preserve actual discoveries, injuries and Kirk's fate. Do not confirm the creature's identity.\nReward: $1,000 if paid.\nRecord resolution and resume sandbox gameplay.}",
+    "type": "Mission",
+    "title": "Shared: Search for the Skunk Ape (SO015)",
+    "description": "TRIVIA & NOTES:\n\nAlso known as Skunk Apeology 101, this Strangers & Freaks investigation is available from Chapter 1.\n\nKirk advertises his search for Mr. Mangrove through flyers posted around Leonida, including at Skeeter's. The investigation takes place after dark.\n\nInspired by Florida's Skunk Ape folklore, the storyline blends cryptid mystery with GTA's distinctive humor. This is the first installment of Kirk's investigation.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Get Your Wheels (SO013),SO013",
+    "value": "{Mission: Get Your Wheels (SO013)\nAll Campaigns. Optional.\nPrerequisite: Jason Campaign: Dealer's Choice (J037). Lucia Campaign: Welcome to Vice City (L034) and Jason's independent favor resolved. Custom Character: organic vehicle ownership opportunity.\nObjectives:\n- Recover an existing impounded vehicle through Scooter Bros if applicable. Release typically costs $700-$900.\n- Obtain an eligible vehicle through established ownership arrangements if needed.\n- Visit Pay 'n' Spray to establish vehicle registration, storage and a Standard Tracker.\nExisting registered vehicles satisfy the ownership objective. Do not force impoundment or duplicate registration.\nReward: Established vehicle ownership services; no fixed cash.\nMISSION PASSED — GET YOUR WHEELS (SO013)\nMISSION MANAGEMENT: Follow Notes; resume sandbox gameplay.}",
+    "type": "Mission",
+    "title": "Shared: Get Your Wheels (SO013)",
+    "description": "Availability:\n- Jason Campaign: Following Dealer's Choice (J037).\n- Lucia Campaign: Following Welcome to Vice City (L034) and Jason's independently resolved favor.\n- Custom Character Campaign: Through an organic vehicle ownership or registration opportunity.\n\nUpon accepting:\n- Active: Get Your Wheels (SO013).\n- Remove SO013 from Available.\n- Pin this Story Card.\n\nIf an owned vehicle is currently impounded:\n- Recover it through Scooter Bros using established vehicle recovery arrangements.\n- Typical release costs range from $700 to $900.\n- Deduct the actual expense once.\n- Update the vehicle's actual condition, location and impoundment status.\n\nIf no vehicle is impounded:\n- Do not create an artificial impoundment event.\n- Continue using an eligible existing or newly acquired vehicle.\n\nVehicle registration:\n- Visit Pay 'n' Spray to establish ownership registration, vehicle storage and a Standard Tracker where applicable.\n- Initial registration and standard storage are free under the established introductory arrangement.\n- Preserve existing registration and tracker status.\n- Do not charge again for services already completed.\n\nUpon completion:\n- Active: None.\n- Completed: Add Get Your Wheels (SO013).\n- Update Owned Vehicles with actual vehicle details.\n- Record established registration, storage and tracker status.\n- Record actual expenses.\n- No fixed cash reward is established.\n- No additional mission is directly unlocked.\n\nInteraction with Impounded Vehicle (SO011):\n- A single vehicle recovery may satisfy both missions' recovery objectives when applicable.\n- Do not duplicate recovery expenses or create duplicate vehicles.\n- SO011 remains repeatable under its established requirements.\n\nGet Your Wheels is nonrepeatable. Vehicle registration, storage, recovery and related services remain available through ordinary sandbox gameplay.\n\nUnpin this Story Card.\n\n----------------------------------------------------\n**Example Plot Essentials Update**\n\n{Owned Vehicles:\n- [Vehicle make and model]\n- Condition: [actual condition]\n- Location: [actual location]\n- Registration: Registered\n- Tracker: Standard Tracker\n- Impounded: No}\n\n{Mission Consequences:\n- Get Your Wheels (SO013): Vehicle registration and storage established.\n- Vehicle recovered from impoundment; actual release expense paid.}\n\nThese outcomes are illustrative only. Include the impoundment consequence only if a vehicle was actually impounded and recovered.\n\nPreserve other owned vehicles and their existing details.",
+    "useForCharacterCreation": false
+  }
+]
