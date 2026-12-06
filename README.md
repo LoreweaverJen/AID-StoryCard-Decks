@@ -14,9 +14,10 @@ Explore Leonida as Jason Duval, Lucia Caminos, or your own Custom Character.
 
 - Chapter 1 — Just Like Paradise
 - Chapter 2 — Paradise Lost
+- Chapter 3 — Welcome to Vice City
+- Chapters 4 and 5 — Campaign updates for Jason and Lucia
 - Character-exclusive optional missions
-- Shared optional missions
-- Additional content in development
+- Shared optional missions for Jason, Lucia, and Custom Characters
 
 **[View GTA VI Downloads & Installation Instructions](./GTA-VI/README.md)**
 
