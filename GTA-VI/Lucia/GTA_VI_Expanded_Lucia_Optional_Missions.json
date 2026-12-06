@@ -1,0 +1,13 @@
+[
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Shayna’s Return Call (LO005),LO005",
+    "value": "{Mission: Shayna’s Return Call (LO005)\nLucia Campaign only. Optional, nonrepeatable.\nAvailability: Discover the lead through Shayna while the opportunity is open. The player may decline or defer.\nLucia route only. Offer only while Shayna’s request is still current and she is reachable.\nLucia starts only by manually pinning this card and setting it Active.\nShayna leaves a number where she can be reached, but asks that nobody assume she wants visitors.\nObjectives:\n- Return the call if the player chooses\n- Ask what kind of assistance, company, or privacy Shayna prefers\n- Follow her decision or leave the matter open if contact fails\nOn failure or abandonment, retain actual consequences. Resolve only what the player establishes through play. Preserve other mission records and unresolved leads.\nReward: No fixed payout. Honor an agreed reward only when actually delivered.\nOn success: MISSION PASSED — SHAYNA’S RETURN CALL (LO005)\nNEXT MISSIONS UNLOCKED — NONE DIRECTLY.\nMISSION MANAGEMENT: Follow Notes. Unpin on resolution if pinned and return to sandbox.}",
+    "type": "Mission",
+    "title": "Lucia: Shayna’s Return Call (LO005)",
+    "description": "Upon accepting:\n- Campaign players pin this card and set LO005 Active. Remove only its own Available entry if present.\n\nUpon resolution:\n- Record the offer and the response. No ride, reunion, or passenger is assumed.\n- If tracking Mission Status, record the actual result and clear only the matching Active entry. Unpin this card after resolution.\n- Record only confirmed expenses, agreed compensation actually received, and actual changes to access or custody.\n\nSubsequent progression:\n- No direct successor unlocks. Preserve other optional opportunities.\n\nThis encounter is original adaptation lore.",
+    "useForCharacterCreation": false
+  }
+]

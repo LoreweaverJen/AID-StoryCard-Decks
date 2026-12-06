@@ -1,0 +1,24 @@
+[
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "It’s a Date! (LO004),It's a Date! (LO004),LO004",
+    "value": "{Mission: It’s a Date! (LO004)\nRequired completed missions: L063. All stated contact and story conditions also apply.\nLucia Campaign only. Optional and nonrepeatable.\nAvailability: Heavy Lifting (L063) completed, Jason is available, and both can spend time together publicly without compromising the plan. Sunset has not begun.\nCourtyard Bar in Stockyard is open. There’s music, a dance floor, and a corner where Lucia and Jason can get a little time to themselves if they both want it.\nObjectives:\n- Make or accept a plan to spend time together at Courtyard Bar.\n- Let the visit take its own course. Drinks, dancing, and conversation are available as the pair choose.\n- Finish when they decide to leave. Let the relationship reflect the scene and record only what was actually spent.\nReward: No cash payout.\nOn success: MISSION PASSED — IT’S A DATE! (LO004)\nNEXT MISSIONS UNLOCKED — None directly.\nMISSION MANAGEMENT: Follow Notes.}",
+    "type": "Mission",
+    "title": "Lucia: It’s a Date! (LO004)",
+    "description": "Availability:\n- Complete Heavy Lifting (L063). Go when your partner is available and it is safe to be seen together, before Sunset.\nUpon accepting:\n- Set It’s a Date! (LO004) as Active, remove LO004 from Available if listed, and pin this card.\nUpon completion:\n- Move LO004 to Completed and unpin this card.\n- Record any actual spending and meaningful relationship changes.\n\nClear only this mission’s Active entry after resolution.\n\nSubsequent progression:\n- No direct mission unlock from this result. Preserve existing available missions and outstanding objectives.",
+    "useForCharacterCreation": false
+  },
+  {
+    "isSpoiler": false,
+    "isPinned": false,
+    "showInStoryCards": true,
+    "keys": "Pool Day (LO003),LO003",
+    "value": "{Mission: Pool Day (LO003)\nRequired completed missions: L059. All stated contact and story conditions also apply.\nLucia Campaign only. Optional and nonrepeatable.\nAvailability: Another Life (L059) completed, the pair have access to the Y Hotel, and Sunset has not begun.\nThere is time for a quiet afternoon by the pool, and Jason is available if Lucia wants to invite him. The pool bar is open and the cabanas give them somewhere to sit. Eddie Acosta sometimes stops by and may mention a party at Heathcliff Heights if they meet.\nObjectives:\n- Choose whether to spend time with Jason at the pool.\n- Let the visit end naturally when the pair are ready to leave. Drinks, conversation, and a walk to the beach are optional.\nIf Eddie extends an invitation, record it as a separate lead. Skipping or deferring the visit leaves main campaign contacts available.\nReward: No cash payout.\nOn success: MISSION PASSED — POOL DAY (LO003)\nNEXT MISSIONS UNLOCKED — Attend Eddie Acosta’s Party (SO017) (if Eddie actually invites the player and the event is open).\nMISSION MANAGEMENT: Follow Notes.}",
+    "type": "Mission",
+    "title": "Lucia: Pool Day (LO003)",
+    "description": "Availability:\n- Another Life (L059) completed. Available during the pair’s Y Hotel stay before Sunset.\nUpon accepting:\n- Set Pool Day (LO003) as Active, remove LO003 from Available if listed, and pin this card.\nUpon completion:\n- Move LO003 to Completed and unpin this card. Note Eddie’s invitation only if he made it.\n\nClear only this mission’s Active entry after resolution.\n\nSubsequent progression checklist:\n- Offer Attend Eddie Acosta’s Party (SO017) if Eddie actually invites the player and the event is open. Add it to Available and Unlocked Missions when eligible if tracking Mission Status. It starts only when separately pinned in campaign play.",
+    "useForCharacterCreation": false
+  }
+]
